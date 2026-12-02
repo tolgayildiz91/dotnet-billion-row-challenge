@@ -103,7 +103,7 @@ Clone or download the repository and open experiments/runtime-evolution/dashboar
 
 ## Five-part research series
 
-1. **One Billion Rows. Six .NET Versions. Zero Source Changes.** Article URL pending publication.
+1. [One Billion Rows. Six .NET Versions. Zero Source Changes.](https://medium.com/@tolgayildiz91/one-billion-rows-six-net-versions-zero-source-changes-0db93b941568)
 2. **From String.Split to SIMD** · Upcoming.
 3. **More Threads, Less Performance?** · Upcoming.
 4. **JIT vs Native AOT** · Upcoming.
