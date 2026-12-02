@@ -1,0 +1,19 @@
+{
+  "generator": "gunnarmorling/1brc CreateMeasurements.java (unmodified)",
+  "generatorCommit": "db064194be375edc02d6dbcd21268ad40f7e2869",
+  "generatorPath": "src/main/java/dev/morling/onebrc/CreateMeasurements.java",
+  "generatorSha256": "efc83686387bfb2fd4b7d03c6e6248ff8828764758ae6dd32ea817a2207a093d",
+  "generatorLicense": "Apache-2.0",
+  "jdk": "openjdk version \"21.0.8\" 2025-07-15 LTS\nOpenJDK Runtime Environment Microsoft-11933218 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Microsoft-11933218 (build 21.0.8+9-LTS, mixed mode, sharing)",
+  "seed": null,
+  "seedNote": "ThreadLocalRandom seed is internal and was not exposed.",
+  "distribution": "Uniform station selection and station-specific Gaussian temperature (σ = 10 °C), rounded to tenths.",
+  "rows": 100000000,
+  "bytes": 1379543457,
+  "uniqueStations": 413,
+  "encoding": "UTF-8 without BOM",
+  "lineEnding": "LF",
+  "sha256": "0cf6414ef252cf98dc0171b89b7b63f982180fe116e8e967a02b264a10ba8bc2",
+  "canonicalOutputSha256": "6ebeea813312dbdd5188f8baeaf0d687aca39aa28eb2bbcbdddc41c94d489b85",
+  "outputSha256": "6ebeea813312dbdd5188f8baeaf0d687aca39aa28eb2bbcbdddc41c94d489b85"
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 540" role="img">
+<rect width="840" height="540" fill="#f6f9fd"/>
+<text x="34" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">Runtime upgrade vs. implementation</text>
+<text x="35" y="81" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">One billion rows · Original campaign · Five processes per condition</text>
+<text x="35" y="110" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">Dots mark medians. Lines show observed min–max.</text>
+<line x1="331.0" y1="175" x2="331.0" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="331.0" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="421.8" y1="175" x2="421.8" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="421.8" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">30</text>
+<line x1="512.6" y1="175" x2="512.6" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="512.6" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">60</text>
+<line x1="603.4" y1="175" x2="603.4" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="603.4" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">90</text>
+<line x1="694.2" y1="175" x2="694.2" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="694.2" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">120</text>
+<line x1="785.0" y1="175" x2="785.0" y2="450" stroke="#dce5ef" stroke-width="1"/>
+<text x="785.0" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="middle">150</text>
+<text x="35" y="191" fill="#162645" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" dominant-baseline="hanging" text-anchor="start">.NET 6 · same binary</text>
+<text x="35" y="219" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">90.8 s  [83.7–134.6]</text>
+<line x1="584.3154804533333" y1="200" x2="584.3154804533333" y2="214" stroke="#275c86" stroke-width="2"/>
+<line x1="738.470704056" y1="200" x2="738.470704056" y2="214" stroke="#275c86" stroke-width="2"/>
+<line x1="584.3154804533333" y1="207" x2="738.470704056" y2="207" stroke="#275c86" stroke-width="4"/>
+<circle cx="605.8806853586666" cy="207" r="7" fill="#275c86"/>
+<text x="35" y="259" fill="#162645" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" dominant-baseline="hanging" text-anchor="start">.NET 11 · same binary</text>
+<text x="35" y="287" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">88.1 s  [75.5–129.1]</text>
+<line x1="559.6484652226667" y1="268" x2="559.6484652226667" y2="282" stroke="#275c86" stroke-width="2"/>
+<line x1="721.8060281173334" y1="268" x2="721.8060281173334" y2="282" stroke="#275c86" stroke-width="2"/>
+<line x1="559.6484652226667" y1="275" x2="721.8060281173334" y2="275" stroke="#275c86" stroke-width="4"/>
+<circle cx="597.533535488" cy="275" r="7" fill="#275c86"/>
+<text x="35" y="327" fill="#162645" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" dominant-baseline="hanging" text-anchor="start">.NET 11 · conventional rebuild</text>
+<text x="35" y="355" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">79.7 s  [77.4–119.7]</text>
+<line x1="565.403876492" y1="336" x2="565.403876492" y2="350" stroke="#275c86" stroke-width="2"/>
+<line x1="693.190784332" y1="336" x2="693.190784332" y2="350" stroke="#275c86" stroke-width="2"/>
+<line x1="565.403876492" y1="343" x2="693.190784332" y2="343" stroke="#275c86" stroke-width="4"/>
+<circle cx="572.0765109226667" cy="343" r="7" fill="#275c86"/>
+<text x="35" y="395" fill="#162645" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" dominant-baseline="hanging" text-anchor="start">.NET 11 · buffered UTF-8</text>
+<text x="35" y="423" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">23.8 s  [21.4–29.8]</text>
+<line x1="395.733047924" y1="404" x2="395.733047924" y2="418" stroke="#16897e" stroke-width="2"/>
+<line x1="421.25785166266667" y1="404" x2="421.25785166266667" y2="418" stroke="#16897e" stroke-width="2"/>
+<line x1="395.733047924" y1="411" x2="421.25785166266667" y2="411" stroke="#16897e" stroke-width="4"/>
+<circle cx="403.07799763733334" cy="411" r="7" fill="#16897e"/>
+<text x="785" y="496" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="end">Wall time (seconds)</text>
+</svg>

@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+/experiments/runtime-evolution/datasets/
+/experiments/runtime-evolution/reproduction/
+/experiments/runtime-evolution/.measurement.lock
+**/__pycache__/
+BenchmarkDotNet.Artifacts/
+*.user

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 482" role="img">
+<rect width="840" height="482" fill="#f6f9fd"/>
+<text x="34" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700" dominant-baseline="hanging" text-anchor="start">Total managed allocation</text>
+<text x="35" y="84" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11 · One billion rows · Original campaign · Five runs per condition</text>
+<text x="35" y="111" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" dominant-baseline="hanging" text-anchor="start">Log scale · dots are medians · lines are min–max</text>
+<line x1="355.0" y1="167" x2="355.0" y2="345" stroke="#dce5ef" stroke-width="1"/>
+<text x="355.0" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1 MiB</text>
+<line x1="462.0" y1="167" x2="462.0" y2="345" stroke="#dce5ef" stroke-width="1"/>
+<text x="462.0" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">32 MiB</text>
+<line x1="569.0" y1="167" x2="569.0" y2="345" stroke="#dce5ef" stroke-width="1"/>
+<text x="569.0" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1 GiB</text>
+<line x1="676.0" y1="167" x2="676.0" y2="345" stroke="#dce5ef" stroke-width="1"/>
+<text x="676.0" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">32 GiB</text>
+<line x1="783.0" y1="167" x2="783.0" y2="345" stroke="#dce5ef" stroke-width="1"/>
+<text x="783.0" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1 TiB</text>
+<text x="35" y="198" fill="#162645" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" dominant-baseline="hanging" text-anchor="start">A1 · Conventional</text>
+<text x="35" y="226" fill="#275c86" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" dominant-baseline="hanging" text-anchor="start">148.808 GiB</text>
+<line x1="723.450473621342" y1="218" x2="723.450473621342" y2="218" stroke="#275c86" stroke-width="4"/>
+<line x1="723.450473621342" y1="211" x2="723.450473621342" y2="225" stroke="#275c86" stroke-width="2"/>
+<line x1="723.450473621342" y1="211" x2="723.450473621342" y2="225" stroke="#275c86" stroke-width="2"/>
+<circle cx="723.450473621342" cy="218" r="7" fill="#275c86"/>
+<text x="35" y="289" fill="#162645" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" dominant-baseline="hanging" text-anchor="start">B · Buffered UTF-8</text>
+<text x="35" y="317" fill="#16897e" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" dominant-baseline="hanging" text-anchor="start">2.29 MiB</text>
+<line x1="380.5311420820944" y1="309" x2="380.5311420820944" y2="309" stroke="#16897e" stroke-width="4"/>
+<line x1="380.5311420820944" y1="302" x2="380.5311420820944" y2="316" stroke="#16897e" stroke-width="2"/>
+<line x1="380.5311420820944" y1="302" x2="380.5311420820944" y2="316" stroke="#16897e" stroke-width="2"/>
+<circle cx="380.5311420820944" cy="309" r="7" fill="#16897e"/>
+<text x="35" y="421" fill="#162645" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" dominant-baseline="hanging" text-anchor="start">A1 allocated 66,648× as many managed bytes over the workload.</text>
+</svg>

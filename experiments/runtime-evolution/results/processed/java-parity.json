@@ -1,0 +1,21 @@
+{
+  "upstreamCommit": "db064194be375edc02d6dbcd21268ad40f7e2869",
+  "sourceSha256": "d63c993ce57fa619eecec643fe60cd35d224289c06f697ffb968d8018cae4fb9",
+  "compiler": "openjdk version \"21.0.8\" 2025-07-15 LTS\r\nOpenJDK Runtime Environment Microsoft-11933218 (build 21.0.8+9-LTS)\r\nOpenJDK 64-Bit Server VM Microsoft-11933218 (build 21.0.8+9-LTS, mixed mode, sharing)",
+  "datasetSha256": "86a122fb769190014e371aace02d302208a20d5524268f0ef20f16695bcd2603",
+  "rows": 1000000000,
+  "stations": 512,
+  "javaStations": 512,
+  "numericalMatches": 512,
+  "disagreements": [],
+  "canonicalByteMatch": true,
+  "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+  "referenceOutputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+  "fixture": {
+    "exact": "{station=-99.4/-99.3/-99.1}",
+    "java": "{station=-99.4/-99.4/-99.1}"
+  },
+  "startedAt": "2026-12-01T21:41:28.431Z",
+  "seconds": 92.7128502,
+  "inputMethod": "temporary byte-for-byte copy"
+}

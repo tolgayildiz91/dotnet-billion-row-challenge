@@ -1,0 +1,42 @@
+[
+  {
+    "target": "net7.0",
+    "runtime": "7.0.20",
+    "executableBytes": 3837440,
+    "toolchain": "14.52.37025 / 10.0.28000.0 / lib/onecore/x64",
+    "sdk": "11.0.100",
+    "compilationContext": "Standard measurement workspace"
+  },
+  {
+    "target": "net8.0",
+    "runtime": "8.0.34",
+    "executableBytes": 2795008,
+    "toolchain": "14.52.37025 / 10.0.28000.0 / lib/onecore/x64",
+    "sdk": "11.0.100",
+    "compilationContext": "Standard measurement workspace"
+  },
+  {
+    "target": "net9.0",
+    "runtime": "9.0.23",
+    "executableBytes": 2083840,
+    "toolchain": "14.52.37025 / 10.0.28000.0 / lib/onecore/x64",
+    "sdk": "11.0.100",
+    "compilationContext": "Standard measurement workspace"
+  },
+  {
+    "target": "net10.0",
+    "runtime": "10.0.15",
+    "executableBytes": 2015744,
+    "toolchain": "14.52.37025 / 10.0.28000.0 / lib/onecore/x64",
+    "sdk": "11.0.100",
+    "compilationContext": "Host task process permitted"
+  },
+  {
+    "target": "net11.0",
+    "runtime": "11.0.0",
+    "executableBytes": 1751040,
+    "toolchain": "14.52.37025 / 10.0.28000.0 / lib/onecore/x64",
+    "sdk": "11.0.100",
+    "compilationContext": "Standard measurement workspace"
+  }
+]

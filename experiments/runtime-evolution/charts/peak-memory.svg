@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" role="img">
+<rect width="900" height="574" fill="#f6f9fd"/>
+<text x="44" y="32" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">Peak process working set</text>
+<text x="44" y="83" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">1 billion rows · Windows x64 · median of five fresh processes</text>
+<line x1="148" y1="132" x2="148" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="148" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="316" y1="132" x2="316" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="316" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">30</text>
+<line x1="484" y1="132" x2="484" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="484" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">60</text>
+<line x1="652" y1="132" x2="652" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="652" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">90</text>
+<line x1="820" y1="132" x2="820" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="820" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">120</text>
+<text x="44" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="start">MiB</text>
+<text x="44" y="156" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">6.0.36</text>
+<rect x="148" y="143" width="390" height="16" fill="#275c86"/>
+<text x="545" y="144" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">69.6</text>
+<rect x="148" y="163" width="120" height="16" fill="#16897e"/>
+<text x="275" y="164" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">21.4</text>
+<text x="44" y="220" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">7.0.20</text>
+<rect x="148" y="207" width="431" height="16" fill="#275c86"/>
+<text x="586" y="208" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">77.0</text>
+<rect x="148" y="227" width="138" height="16" fill="#16897e"/>
+<text x="293" y="228" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">24.6</text>
+<text x="44" y="284" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">8.0.34</text>
+<rect x="148" y="271" width="421" height="16" fill="#275c86"/>
+<text x="576" y="272" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">75.2</text>
+<rect x="148" y="291" width="141" height="16" fill="#16897e"/>
+<text x="296" y="292" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">25.2</text>
+<text x="44" y="348" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">9.0.23</text>
+<rect x="148" y="335" width="418" height="16" fill="#275c86"/>
+<text x="573" y="336" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">74.7</text>
+<rect x="148" y="355" width="143" height="16" fill="#16897e"/>
+<text x="298" y="356" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">25.5</text>
+<text x="44" y="412" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">10.0.15</text>
+<rect x="148" y="399" width="422" height="16" fill="#275c86"/>
+<text x="577" y="400" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">75.4</text>
+<rect x="148" y="419" width="172" height="16" fill="#16897e"/>
+<text x="327" y="420" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">30.7</text>
+<text x="44" y="476" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">11.0.0</text>
+<rect x="148" y="463" width="427" height="16" fill="#275c86"/>
+<text x="582" y="464" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">76.2</text>
+<rect x="148" y="483" width="176" height="16" fill="#16897e"/>
+<text x="331" y="484" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">31.5</text>
+<rect x="44" y="108" width="11" height="11" fill="#275c86"/>
+<text x="62" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">A1</text>
+<rect x="234" y="108" width="11" height="11" fill="#16897e"/>
+<text x="252" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">B</text>
+</svg>

@@ -1,0 +1,9 @@
+# Threats to validity
+
+- A1 changes the build target and loaded runtime together. Reference assemblies and generated runtime configurations can differ even under one SDK and explicit language version. A2 fixes the application artifacts and varies the selected runtime bundle. The bundle includes the native execution engine, GC, runtime libraries and defaults.
+- Windows cache contents and paging were not manipulated. Dataset verification and the reference invocation read the complete file before timing. Peak working set includes runtime and OS process accounting effects. Neither a physical disk rate nor an uncontended CPU rate can be isolated here.
+- This is a single workstation under the Windows Balanced plan. Thermal state, background work and OS scheduling can affect run placement. The synthetic dataset uses 512 stations, 16 equally likely temperatures per station and a fixed pseudorandom prefix shared across sizes. Other distributions, byte lengths, station cardinalities, line endings and architectures can change costs.
+- The experiment fixes one current patch per major. It does not estimate patch-to-patch variation or the supported lifetime of any release. Historical runtime builds are used for measurement.
+- Wall time includes a small telemetry write common to all configurations. In-process metrics omit some startup costs. No hardware-counter evidence is available unless explicitly reported in a supplementary profiling result.
+- Five repetitions support descriptive statistics. Treat small differences in the context of the full ranges and the run positions. The data does not justify rank claims against externally published challenge numbers.
+- The reference uses exact decimal arithmetic. Original Java baseline behavior near floating-point midpoints is tested separately from the mathematical contract.

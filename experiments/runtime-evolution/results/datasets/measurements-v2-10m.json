@@ -1,0 +1,10 @@
+{
+  "generator": "synthetic-stations-v2-splitmix64",
+  "seed": 20261201,
+  "rows": 10000000,
+  "bytes": 132855562,
+  "uniqueStations": 512,
+  "encoding": "UTF-8 without BOM",
+  "lineEnding": "LF",
+  "sha256": "338e1231346dccd2ee1cb337be2dadd1190058dcfe278136ec98171d00b002de"
+}

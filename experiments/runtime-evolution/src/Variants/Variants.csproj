@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net6.0;net7.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+    <UseAppHost Condition="'$(PublishAot)' != 'true'">false</UseAppHost>
+    <LangVersion Condition="'$(TargetFramework)' == 'net9.0' Or '$(TargetFramework)' == 'net10.0' Or '$(TargetFramework)' == 'net11.0'">13.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Experiment/Canonical.cs" Link="Common/Canonical.cs" />
+    <Compile Include="../Experiment/Conventional.cs" Link="Common/Conventional.cs" />
+    <Compile Include="../Experiment/Buffered.cs" Link="Common/Buffered.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 526" role="img">
+<rect width="900" height="526" fill="#f6f9fd"/>
+<text x="44" y="32" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">How much did timings move?</text>
+<text x="44" y="83" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Track A1 · each point is one fresh process · vertical marks are medians</text>
+<line x1="148" y1="130" x2="148" y2="460" stroke="#dce5ef" stroke-width="1"/>
+<text x="148" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="316" y1="130" x2="316" y2="460" stroke="#dce5ef" stroke-width="1"/>
+<text x="316" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">40</text>
+<line x1="485" y1="130" x2="485" y2="460" stroke="#dce5ef" stroke-width="1"/>
+<text x="485" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">80</text>
+<line x1="654" y1="130" x2="654" y2="460" stroke="#dce5ef" stroke-width="1"/>
+<text x="654" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">120</text>
+<line x1="822" y1="130" x2="822" y2="460" stroke="#dce5ef" stroke-width="1"/>
+<text x="822" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">160</text>
+<text x="44" y="470" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="start">Seconds</text>
+<text x="44" y="148" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">6.0.36</text>
+<line x1="510" y1="156" x2="745" y2="156" stroke="#275c86" stroke-width="2"/>
+<line x1="547" y1="138" x2="547" y2="174" stroke="#16897e" stroke-width="3"/>
+<circle cx="547" cy="146" r="4" fill="#275c86"/>
+<circle cx="523" cy="151" r="4" fill="#275c86"/>
+<circle cx="712" cy="156" r="4" fill="#275c86"/>
+<circle cx="745" cy="161" r="4" fill="#275c86"/>
+<circle cx="510" cy="166" r="4" fill="#275c86"/>
+<text x="44" y="203" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">7.0.20</text>
+<line x1="552" y1="211" x2="749" y2="211" stroke="#275c86" stroke-width="2"/>
+<line x1="586" y1="193" x2="586" y2="229" stroke="#16897e" stroke-width="3"/>
+<circle cx="552" cy="201" r="4" fill="#275c86"/>
+<circle cx="586" cy="206" r="4" fill="#275c86"/>
+<circle cx="720" cy="211" r="4" fill="#275c86"/>
+<circle cx="749" cy="216" r="4" fill="#275c86"/>
+<circle cx="571" cy="221" r="4" fill="#275c86"/>
+<text x="44" y="258" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">8.0.34</text>
+<line x1="521" y1="266" x2="780" y2="266" stroke="#275c86" stroke-width="2"/>
+<line x1="624" y1="248" x2="624" y2="284" stroke="#16897e" stroke-width="3"/>
+<circle cx="553" cy="256" r="4" fill="#275c86"/>
+<circle cx="521" cy="261" r="4" fill="#275c86"/>
+<circle cx="780" cy="266" r="4" fill="#275c86"/>
+<circle cx="712" cy="271" r="4" fill="#275c86"/>
+<circle cx="624" cy="276" r="4" fill="#275c86"/>
+<text x="44" y="313" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">9.0.23</text>
+<line x1="541" y1="321" x2="755" y2="321" stroke="#275c86" stroke-width="2"/>
+<line x1="689" y1="303" x2="689" y2="339" stroke="#16897e" stroke-width="3"/>
+<circle cx="541" cy="311" r="4" fill="#275c86"/>
+<circle cx="702" cy="316" r="4" fill="#275c86"/>
+<circle cx="755" cy="321" r="4" fill="#275c86"/>
+<circle cx="689" cy="326" r="4" fill="#275c86"/>
+<circle cx="576" cy="331" r="4" fill="#275c86"/>
+<text x="44" y="368" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">10.0.15</text>
+<line x1="466" y1="376" x2="615" y2="376" stroke="#275c86" stroke-width="2"/>
+<line x1="486" y1="358" x2="486" y2="394" stroke="#16897e" stroke-width="3"/>
+<circle cx="486" cy="366" r="4" fill="#275c86"/>
+<circle cx="479" cy="371" r="4" fill="#275c86"/>
+<circle cx="615" cy="376" r="4" fill="#275c86"/>
+<circle cx="612" cy="381" r="4" fill="#275c86"/>
+<circle cx="466" cy="386" r="4" fill="#275c86"/>
+<text x="44" y="423" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">11.0.0</text>
+<line x1="474" y1="431" x2="652" y2="431" stroke="#275c86" stroke-width="2"/>
+<line x1="484" y1="413" x2="484" y2="449" stroke="#16897e" stroke-width="3"/>
+<circle cx="474" cy="421" r="4" fill="#275c86"/>
+<circle cx="634" cy="426" r="4" fill="#275c86"/>
+<circle cx="652" cy="431" r="4" fill="#275c86"/>
+<circle cx="476" cy="436" r="4" fill="#275c86"/>
+<circle cx="484" cy="441" r="4" fill="#275c86"/>
+</svg>

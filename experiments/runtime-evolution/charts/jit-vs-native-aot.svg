@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img">
+<rect width="900" height="510" fill="#f6f9fd"/>
+<text x="44" y="32" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">JIT and Native AOT</text>
+<text x="44" y="83" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Same buffered parser · 100,000,000 rows · Windows x64</text>
+<line x1="148" y1="132" x2="148" y2="452" stroke="#dce5ef" stroke-width="1"/>
+<text x="148" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="316" y1="132" x2="316" y2="452" stroke="#dce5ef" stroke-width="1"/>
+<text x="316" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1</text>
+<line x1="484" y1="132" x2="484" y2="452" stroke="#dce5ef" stroke-width="1"/>
+<text x="484" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">2</text>
+<line x1="652" y1="132" x2="652" y2="452" stroke="#dce5ef" stroke-width="1"/>
+<text x="652" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">3</text>
+<line x1="820" y1="132" x2="820" y2="452" stroke="#dce5ef" stroke-width="1"/>
+<text x="820" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">4</text>
+<text x="44" y="463" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="start">Seconds</text>
+<text x="44" y="156" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">7.0.20</text>
+<rect x="148" y="143" width="570" height="16" fill="#275c86"/>
+<text x="725" y="144" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3.4</text>
+<rect x="148" y="163" width="481" height="16" fill="#16897e"/>
+<text x="636" y="164" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.9</text>
+<text x="44" y="220" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">8.0.34</text>
+<rect x="148" y="207" width="440" height="16" fill="#275c86"/>
+<text x="595" y="208" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.6</text>
+<rect x="148" y="227" width="476" height="16" fill="#16897e"/>
+<text x="631" y="228" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.8</text>
+<text x="44" y="284" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">9.0.23</text>
+<rect x="148" y="271" width="431" height="16" fill="#275c86"/>
+<text x="586" y="272" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.6</text>
+<rect x="148" y="291" width="515" height="16" fill="#16897e"/>
+<text x="670" y="292" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3.1</text>
+<text x="44" y="348" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">10.0.15</text>
+<rect x="148" y="335" width="508" height="16" fill="#275c86"/>
+<text x="663" y="336" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3.0</text>
+<rect x="148" y="355" width="462" height="16" fill="#16897e"/>
+<text x="617" y="356" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.7</text>
+<text x="44" y="412" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">11.0.0</text>
+<rect x="148" y="399" width="422" height="16" fill="#275c86"/>
+<text x="577" y="400" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">2.5</text>
+<rect x="148" y="419" width="523" height="16" fill="#16897e"/>
+<text x="678" y="420" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3.1</text>
+<rect x="44" y="108" width="11" height="11" fill="#275c86"/>
+<text x="62" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">JIT</text>
+<rect x="234" y="108" width="11" height="11" fill="#16897e"/>
+<text x="252" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">Native AOT</text>
+</svg>

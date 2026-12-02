@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Verified end-to-end .NET runtime measurements on one billion UTF-8 temperature records.">
+  <title>The Billion Row Experiment | Benchmark dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="measurements.js"></script>
+  <script defer src="controlled.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="kicker">.NET PERFORMANCE RESEARCH</p>
+      <h1>The Billion<br>Row Experiment</h1>
+      <p class="intro">A single workload across six .NET generations. Explore verified runtime, parsing and parallel scaling measurements.</p>
+      <nav aria-label="Research resources">
+        <a href="../docs/methodology/BENCHMARK_PROTOCOL.md">Methodology</a>
+        <a href="../docs/methodology/THREATS_TO_VALIDITY.md">Limitations</a>
+      </nav>
+    </header>
+    <section class="panel" aria-labelledby="explore">
+      <div class="section-head">
+        <h2 id="explore">Explore measurements</h2>
+        <p id="coverage" role="status"></p>
+      </div>
+      <div class="filters">
+        <label>Campaign<select id="campaign">
+          <option value="">Original campaign</option>
+        </select></label>
+        <label>Dataset<select id="dataset">
+          <option value="1000000000">1 billion rows</option>
+          <option value="100000000">100 million rows</option>
+          <option value="10000000">10 million rows</option>
+        </select></label>
+        <label>Experiment<select id="mode">
+          <option value="A1">A1 · Same source</option>
+          <option value="A2">A2 · Same managed IL</option>
+          <option value="B">B · Buffered UTF-8</option>
+          <option value="Scale">Parallel scaling</option>
+          <option value="Ladder">Optimization ladder</option>
+          <option value="C">C · Runtime-specific</option>
+          <option value="D">D · JIT vs Native AOT</option>
+        </select></label>
+        <label>Runtime<select id="runtime"><option value="">All available</option></select></label>
+        <label>CPU placement<select id="placement"><option value="">All placements</option></select></label>
+        <label>Metric<select id="metric">
+          <option value="wall">Execution time (seconds)</option>
+          <option value="throughput">Throughput (million rows/s)</option>
+          <option value="peakWorkingSet">Peak working set (MiB)</option>
+          <option value="allocations">Managed allocations</option>
+          <option value="parallelEfficiency">Parallel efficiency (%)</option>
+          <option value="startup">Startup (milliseconds)</option>
+          <option value="executableBytes">Executable size (KiB)</option>
+        </select></label>
+        <label>View<select id="view">
+          <option value="">Chart and table</option>
+          <option value="chart">Chart only</option>
+          <option value="table">Table only</option>
+        </select></label>
+      </div>
+      <p id="dataset-summary" class="context-note"></p>
+      <div id="plot" class="plot" aria-live="polite"></div>
+      <div id="table-wrap" class="table-wrap" tabindex="0" aria-label="Scrollable results table">
+        <table>
+          <caption>Median metrics and sample range by condition</caption>
+          <thead><tr><th scope="col">Condition</th><th scope="col">Runs</th><th scope="col">Time (s)</th><th scope="col">Range (s)</th><th scope="col">CV</th><th scope="col">M rows/s</th><th scope="col">Peak MiB</th><th scope="col">Allocated</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel details" aria-labelledby="context">
+      <h2 id="context">Measurement context</h2>
+      <dl>
+        <div><dt>Host</dt><dd id="host">Environment inventory unavailable</dd></div>
+        <div><dt>Cache</dt><dd>Uncontrolled after checksum and reference reads</dd></div>
+        <div><dt>Verification</dt><dd>Canonical UTF-8 output matched against the independent decimal reference</dd></div>
+        <div><dt>Placement</dt><dd>Controlled series report the inherited process CPU mask. The original campaign used default scheduling.</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>

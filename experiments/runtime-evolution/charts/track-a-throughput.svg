@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" role="img">
+<rect width="900" height="574" fill="#f6f9fd"/>
+<text x="44" y="32" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">Track A1 · Conventional C# throughput</text>
+<text x="44" y="83" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">1 billion rows · Windows x64 · median of five fresh processes</text>
+<line x1="148" y1="132" x2="148" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="148" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="316" y1="132" x2="316" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="316" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">4</text>
+<line x1="484" y1="132" x2="484" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="484" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">8</text>
+<line x1="652" y1="132" x2="652" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="652" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">12</text>
+<line x1="820" y1="132" x2="820" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="820" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">16</text>
+<text x="44" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="start">M rows/s</text>
+<text x="44" y="156" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">6.0.36</text>
+<rect x="148" y="143" width="444" height="36" fill="#275c86"/>
+<text x="599" y="144" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">10.6</text>
+<text x="44" y="220" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">7.0.20</text>
+<rect x="148" y="207" width="404" height="36" fill="#275c86"/>
+<text x="559" y="208" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">9.6</text>
+<text x="44" y="284" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">8.0.34</text>
+<rect x="148" y="271" width="372" height="36" fill="#275c86"/>
+<text x="527" y="272" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">8.9</text>
+<text x="44" y="348" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">9.0.23</text>
+<rect x="148" y="335" width="327" height="36" fill="#275c86"/>
+<text x="482" y="336" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">7.8</text>
+<text x="44" y="412" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">10.0.15</text>
+<rect x="148" y="399" width="523" height="36" fill="#275c86"/>
+<text x="678" y="400" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">12.5</text>
+<text x="44" y="476" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">11.0.0</text>
+<rect x="148" y="463" width="527" height="36" fill="#275c86"/>
+<text x="682" y="464" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">12.6</text>
+<rect x="44" y="108" width="11" height="11" fill="#275c86"/>
+<text x="62" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">Track A1</text>
+</svg>

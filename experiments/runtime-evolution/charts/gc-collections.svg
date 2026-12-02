@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" role="img">
+<rect width="900" height="574" fill="#f6f9fd"/>
+<text x="44" y="32" fill="#162645" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700" dominant-baseline="hanging" text-anchor="start">Garbage collections by generation</text>
+<text x="44" y="83" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Track A1 · 1 billion rows · median counts</text>
+<line x1="148" y1="132" x2="148" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="148" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="316" y1="132" x2="316" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="316" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">900</text>
+<line x1="484" y1="132" x2="484" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="484" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1800</text>
+<line x1="652" y1="132" x2="652" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="652" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">2700</text>
+<line x1="820" y1="132" x2="820" y2="516" stroke="#dce5ef" stroke-width="1"/>
+<text x="820" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="middle">3600</text>
+<text x="44" y="527" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="14" font-weight="400" dominant-baseline="hanging" text-anchor="start">Collections</text>
+<text x="44" y="156" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">6.0.36</text>
+<rect x="148" y="143" width="594" height="9" fill="#275c86"/>
+<text x="749" y="144" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3184</text>
+<rect x="148" y="156" width="2" height="9" fill="#16897e"/>
+<text x="157" y="157" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">9</text>
+<text x="155" y="171" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">0</text>
+<text x="44" y="220" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">7.0.20</text>
+<rect x="148" y="207" width="594" height="9" fill="#275c86"/>
+<text x="749" y="208" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3184</text>
+<rect x="148" y="220" width="2" height="9" fill="#16897e"/>
+<text x="157" y="221" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">10</text>
+<text x="155" y="235" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">1</text>
+<text x="44" y="284" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">8.0.34</text>
+<rect x="148" y="271" width="594" height="9" fill="#275c86"/>
+<text x="749" y="272" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3183</text>
+<rect x="148" y="284" width="2" height="9" fill="#16897e"/>
+<text x="157" y="285" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">11</text>
+<text x="155" y="299" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">1</text>
+<text x="44" y="348" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">9.0.23</text>
+<rect x="148" y="335" width="594" height="9" fill="#275c86"/>
+<text x="749" y="336" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3183</text>
+<rect x="148" y="348" width="2" height="9" fill="#16897e"/>
+<text x="157" y="349" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">12</text>
+<text x="155" y="363" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">1</text>
+<text x="44" y="412" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">10.0.15</text>
+<rect x="148" y="399" width="594" height="9" fill="#275c86"/>
+<text x="749" y="400" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3183</text>
+<rect x="148" y="412" width="1" height="9" fill="#16897e"/>
+<text x="156" y="413" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">7</text>
+<text x="155" y="427" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">0</text>
+<text x="44" y="476" fill="#162645" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="start">11.0.0</text>
+<rect x="148" y="463" width="594" height="9" fill="#275c86"/>
+<text x="749" y="464" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">3183</text>
+<rect x="148" y="476" width="1" height="9" fill="#16897e"/>
+<text x="156" y="477" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">7</text>
+<text x="155" y="491" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">0</text>
+<rect x="44" y="108" width="11" height="11" fill="#275c86"/>
+<text x="62" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">Gen 0</text>
+<rect x="234" y="108" width="11" height="11" fill="#16897e"/>
+<text x="252" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">Gen 1</text>
+<rect x="424" y="108" width="11" height="11" fill="#795498"/>
+<text x="442" y="106" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="13" font-weight="400" dominant-baseline="hanging" text-anchor="start">Gen 2</text>
+</svg>
