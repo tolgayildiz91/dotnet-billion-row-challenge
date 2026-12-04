@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img">
+<title>The route to a subsecond median</title>
+<rect width="1400" height="760" fill="#ffffff"/>
+<text x="68" y="42" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#17233b">The route to a subsecond median</text>
+<text x="68" y="109" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#4d617c">Configuration medians in seconds · All cases use 1 billion rows</text>
+<path d="M68 690L1330 690" stroke="#d9e2ee" stroke-width="2"/>
+<text x="68" y="712" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#4d617c">Sources: scale-1b, confirm, hot-confirm and subsecond-confirm</text>
+<text x="68" y="205" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17233b">Buffered UTF-8</text>
+<text x="68" y="245" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Historical · 32 partitions</text>
+<rect x="510" y="207" width="690" height="46" rx="5" fill="#61718d"/>
+<text x="1215" y="213" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#17233b">1.977 s</text>
+<text x="68" y="312" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17233b">Direct packed tag</text>
+<text x="68" y="352" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Scale curve · 32 partitions</text>
+<rect x="510" y="314" width="395" height="46" rx="5" fill="#6742ba"/>
+<text x="920" y="320" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#17233b">1.134 s</text>
+<text x="68" y="419" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17233b">Specialized pinned</text>
+<text x="68" y="459" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Discovery · 32 workers</text>
+<rect x="510" y="421" width="332" height="46" rx="5" fill="#007782"/>
+<text x="857" y="427" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#17233b">0.953 s</text>
+<text x="68" y="526" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17233b">Specialized pinned</text>
+<text x="68" y="566" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Confirmation · 32 workers</text>
+<rect x="510" y="528" width="334" height="46" rx="5" fill="#007782"/>
+<text x="859" y="534" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#17233b">0.958 s</text>
+<path d="M859 180L859 620" stroke="#a04829" stroke-width="2"/>
+<text x="832" y="637" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#17233b">1.0 s</text>
+</svg>

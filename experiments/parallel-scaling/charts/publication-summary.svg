@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img">
+<title>Complete aggregation of one billion rows</title>
+<rect width="1400" height="760" fill="#ffffff"/>
+<text x="68" y="42" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#17233b">Complete aggregation of one billion rows</text>
+<text x="68" y="109" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#4d617c">AMD Ryzen 9 9950X3D · Windows · .NET 11.0.0</text>
+<path d="M68 690L1330 690" stroke="#d9e2ee" stroke-width="2"/>
+<text x="68" y="712" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#4d617c">Source: two independent series on the same host, input and Release binary</text>
+<text x="68" y="205" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="108" font-weight="700" fill="#6742ba">0.953 s</text>
+<text x="68" y="323" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#17233b">DISCOVERY · 6/10 BELOW 1s</text>
+<text x="740" y="205" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="108" font-weight="700" fill="#007782">0.958 s</text>
+<text x="740" y="323" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#17233b">CONFIRMATION · 10/10 BELOW 1s</text>
+<path d="M68 395L1330 395" stroke="#d9e2ee" stroke-width="2"/>
+<text x="68" y="477" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="51" font-weight="700" fill="#17233b">13.94 GB/s</text>
+<text x="68" y="548" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Effective input rate</text>
+<text x="503" y="477" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="51" font-weight="700" fill="#17233b">68.06 MiB</text>
+<text x="503" y="548" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Cumulative managed allocation</text>
+<text x="938" y="477" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="51" font-weight="700" fill="#17233b">75.18 MiB</text>
+<text x="938" y="548" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Peak working set</text>
+<text x="68" y="622" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">Discovery medians · 16 physical cores · 32 pinned workers · File-cache residency uncontrolled</text>
+</svg>

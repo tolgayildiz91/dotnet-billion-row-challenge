@@ -112,3 +112,7 @@ Clone or download the repository and open experiments/runtime-evolution/dashboar
 ## Contributing
 
 For a benchmark improvement or correction, provide runtime identity, selected dataset and output hashes, a correctness reproduction and measured differences under comparable conditions. [Prior art](experiments/runtime-evolution/docs/research/PRIOR_ART.md) · [Third-party notices](experiments/runtime-evolution/docs/THIRD_PARTY_NOTICES.md) · [MIT license](LICENSE)
+
+## Parallel scaling
+
+The 32-worker .NET 11 configuration processed the complete 1B workload in a discovery median of 0.953 s, with 6 of 10 runs below one second. A separate confirmation returned a 0.958 s median and all 10 runs below one second. The fixed-mask synchronization controls, affinity and SMT tests, parser source, and verified reproduction commands are in the [parallel scaling experiment](experiments/parallel-scaling/).

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 610" role="img">
+<rect width="940" height="610" fill="#f5f8fc"/>
+<text x="40" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" dominant-baseline="hanging" text-anchor="start">Same core count, different L3 groups</text>
+<text x="41" y="77" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11.0.0 · synthetic 1B · direct-tag AVX-512 · 10 processes per point</text>
+<text x="41" y="105" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Median process wall time (s)</text>
+<line x1="99" y1="495" x2="881" y2="495" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="486" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0</text>
+<line x1="99" y1="418" x2="881" y2="418" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="409" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">4</text>
+<line x1="99" y1="340" x2="881" y2="340" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="331" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">8</text>
+<line x1="99" y1="262" x2="881" y2="262" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="253" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">12</text>
+<line x1="99" y1="185" x2="881" y2="185" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="176" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">16</text>
+<text x="99" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1</text>
+<text x="211" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">2</text>
+<text x="434" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">4</text>
+<text x="881" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">8</text>
+<circle cx="48" cy="147" r="4" fill="#136b85"/>
+<text x="62" y="138" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">32 MiB L3</text>
+<line x1="99" y1="218" x2="211" y2="361" stroke="#136b85" stroke-width="3"/>
+<line x1="211" y1="361" x2="434" y2="425" stroke="#136b85" stroke-width="3"/>
+<line x1="434" y1="425" x2="881" y2="456" stroke="#136b85" stroke-width="3"/>
+<circle cx="99" cy="218" r="5" fill="#136b85"/>
+<circle cx="211" cy="361" r="5" fill="#136b85"/>
+<circle cx="434" cy="425" r="5" fill="#136b85"/>
+<circle cx="881" cy="456" r="5" fill="#136b85"/>
+<circle cx="338" cy="147" r="4" fill="#2856a3"/>
+<text x="352" y="138" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">96 MiB L3</text>
+<line x1="99" y1="209" x2="211" y2="359" stroke="#2856a3" stroke-width="3"/>
+<line x1="211" y1="359" x2="434" y2="424" stroke="#2856a3" stroke-width="3"/>
+<line x1="434" y1="424" x2="881" y2="455" stroke="#2856a3" stroke-width="3"/>
+<circle cx="99" cy="209" r="5" fill="#2856a3"/>
+<circle cx="211" cy="359" r="5" fill="#2856a3"/>
+<circle cx="434" cy="424" r="5" fill="#2856a3"/>
+<circle cx="881" cy="455" r="5" fill="#2856a3"/>
+<text x="881" y="553" fill="#162645" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" dominant-baseline="hanging" text-anchor="end">Pinned process mask: one logical processor per physical core</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 303" role="img">
+<rect width="940" height="303" fill="#f5f8fc"/>
+<text x="40" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" dominant-baseline="hanging" text-anchor="start">The one-second threshold</text>
+<text x="41" y="77" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11.0.0 · synthetic 1B · 32 pinned dedicated workers</text>
+<text x="41" y="105" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Observed min–max and median wall time (s) · dots are processes</text>
+<line x1="352" y1="151" x2="352" y2="239" stroke="#dce5ef" stroke-width="1"/>
+<text x="352" y="249" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="468" y1="151" x2="468" y2="239" stroke="#dce5ef" stroke-width="1"/>
+<text x="468" y="249" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0.3</text>
+<line x1="583" y1="151" x2="583" y2="239" stroke="#dce5ef" stroke-width="1"/>
+<text x="583" y="249" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0.6</text>
+<line x1="698" y1="151" x2="698" y2="239" stroke="#dce5ef" stroke-width="1"/>
+<text x="698" y="249" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0.9</text>
+<line x1="814" y1="151" x2="814" y2="239" stroke="#dce5ef" stroke-width="1"/>
+<text x="814" y="249" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1.2</text>
+<line x1="737" y1="151" x2="737" y2="239" stroke="#b44f32" stroke-width="2"/>
+<text x="737" y="129" fill="#b44f32" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" dominant-baseline="hanging" text-anchor="middle">1.0 s</text>
+<text x="40" y="164" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Initial campaign · n=10</text>
+<line x1="706" y1="173" x2="761" y2="173" stroke="#136b85" stroke-width="2"/>
+<line x1="706" y1="169" x2="706" y2="177" stroke="#136b85" stroke-width="2"/>
+<line x1="761" y1="169" x2="761" y2="177" stroke="#136b85" stroke-width="2"/>
+<circle cx="706" cy="167" r="3" fill="#136b85"/>
+<circle cx="719" cy="170" r="3" fill="#136b85"/>
+<circle cx="719" cy="173" r="3" fill="#136b85"/>
+<circle cx="742" cy="176" r="3" fill="#136b85"/>
+<circle cx="761" cy="179" r="3" fill="#136b85"/>
+<circle cx="757" cy="167" r="3" fill="#136b85"/>
+<circle cx="716" cy="170" r="3" fill="#136b85"/>
+<circle cx="713" cy="173" r="3" fill="#136b85"/>
+<circle cx="716" cy="176" r="3" fill="#136b85"/>
+<circle cx="744" cy="179" r="3" fill="#136b85"/>
+<circle cx="719" cy="173" r="6" fill="#136b85"/>
+<text x="897" y="164" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">0.953</text>
+<text x="40" y="208" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Independent repeat · n=10</text>
+<line x1="714" y1="217" x2="732" y2="217" stroke="#2856a3" stroke-width="2"/>
+<line x1="714" y1="213" x2="714" y2="221" stroke="#2856a3" stroke-width="2"/>
+<line x1="732" y1="213" x2="732" y2="221" stroke="#2856a3" stroke-width="2"/>
+<circle cx="720" cy="211" r="3" fill="#2856a3"/>
+<circle cx="717" cy="214" r="3" fill="#2856a3"/>
+<circle cx="720" cy="217" r="3" fill="#2856a3"/>
+<circle cx="731" cy="220" r="3" fill="#2856a3"/>
+<circle cx="722" cy="223" r="3" fill="#2856a3"/>
+<circle cx="718" cy="211" r="3" fill="#2856a3"/>
+<circle cx="714" cy="214" r="3" fill="#2856a3"/>
+<circle cx="730" cy="217" r="3" fill="#2856a3"/>
+<circle cx="723" cy="220" r="3" fill="#2856a3"/>
+<circle cx="732" cy="223" r="3" fill="#2856a3"/>
+<circle cx="721" cy="217" r="6" fill="#2856a3"/>
+<text x="897" y="208" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">0.958</text>
+</svg>

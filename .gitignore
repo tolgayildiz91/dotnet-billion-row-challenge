@@ -6,3 +6,5 @@
 **/__pycache__/
 BenchmarkDotNet.Artifacts/
 *.user
+/experiments/parallel-scaling/datasets/
+/experiments/parallel-scaling/reproduction/

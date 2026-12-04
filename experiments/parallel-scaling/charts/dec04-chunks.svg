@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 610" role="img">
+<rect width="940" height="610" fill="#f5f8fc"/>
+<text x="40" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" dominant-baseline="hanging" text-anchor="start">Scheduling chunk size sensitivity</text>
+<text x="41" y="77" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11.0.0 · synthetic 100M · direct-tag AVX-512 · 7 processes per point</text>
+<text x="41" y="105" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Median wall time (s) · same 1 MiB I/O buffer</text>
+<line x1="99" y1="495" x2="881" y2="495" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="486" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0</text>
+<line x1="99" y1="418" x2="881" y2="418" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="409" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0.2</text>
+<line x1="99" y1="340" x2="881" y2="340" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="331" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0.4</text>
+<line x1="99" y1="262" x2="881" y2="262" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="253" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0.6</text>
+<line x1="99" y1="185" x2="881" y2="185" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="176" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0.8</text>
+<text x="99" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">64 KiB</text>
+<text x="229" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">256 KiB</text>
+<text x="360" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1 MiB</text>
+<text x="490" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">4 MiB</text>
+<text x="620" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">16 MiB</text>
+<text x="751" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">64 MiB</text>
+<text x="881" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">256 MiB</text>
+<circle cx="48" cy="147" r="4" fill="#136b85"/>
+<text x="62" y="138" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">16 physical cores</text>
+<line x1="99" y1="337" x2="229" y2="361" stroke="#136b85" stroke-width="3"/>
+<line x1="229" y1="361" x2="360" y2="364" stroke="#136b85" stroke-width="3"/>
+<line x1="360" y1="364" x2="490" y2="364" stroke="#136b85" stroke-width="3"/>
+<line x1="490" y1="364" x2="620" y2="364" stroke="#136b85" stroke-width="3"/>
+<line x1="620" y1="364" x2="751" y2="342" stroke="#136b85" stroke-width="3"/>
+<line x1="751" y1="342" x2="881" y2="287" stroke="#136b85" stroke-width="3"/>
+<circle cx="99" cy="337" r="5" fill="#136b85"/>
+<circle cx="229" cy="361" r="5" fill="#136b85"/>
+<circle cx="360" cy="364" r="5" fill="#136b85"/>
+<circle cx="490" cy="364" r="5" fill="#136b85"/>
+<circle cx="620" cy="364" r="5" fill="#136b85"/>
+<circle cx="751" cy="342" r="5" fill="#136b85"/>
+<circle cx="881" cy="287" r="5" fill="#136b85"/>
+<circle cx="338" cy="147" r="4" fill="#2856a3"/>
+<text x="352" y="138" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">32 eligible logical processors</text>
+<line x1="99" y1="349" x2="229" y2="372" stroke="#2856a3" stroke-width="3"/>
+<line x1="229" y1="372" x2="360" y2="375" stroke="#2856a3" stroke-width="3"/>
+<line x1="360" y1="375" x2="490" y2="375" stroke="#2856a3" stroke-width="3"/>
+<line x1="490" y1="375" x2="620" y2="372" stroke="#2856a3" stroke-width="3"/>
+<line x1="620" y1="372" x2="751" y2="359" stroke="#2856a3" stroke-width="3"/>
+<line x1="751" y1="359" x2="881" y2="289" stroke="#2856a3" stroke-width="3"/>
+<circle cx="99" cy="349" r="5" fill="#2856a3"/>
+<circle cx="229" cy="372" r="5" fill="#2856a3"/>
+<circle cx="360" cy="375" r="5" fill="#2856a3"/>
+<circle cx="490" cy="375" r="5" fill="#2856a3"/>
+<circle cx="620" cy="372" r="5" fill="#2856a3"/>
+<circle cx="751" cy="359" r="5" fill="#2856a3"/>
+<circle cx="881" cy="289" r="5" fill="#2856a3"/>
+<text x="881" y="553" fill="#162645" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" dominant-baseline="hanging" text-anchor="end">Scheduling chunk size · logarithmic axis</text>
+</svg>

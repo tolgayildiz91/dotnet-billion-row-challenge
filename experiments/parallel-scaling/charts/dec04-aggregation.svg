@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 479" role="img">
+<rect width="940" height="479" fill="#f5f8fc"/>
+<text x="40" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" dominant-baseline="hanging" text-anchor="start">A lock per row changes the scaling curve</text>
+<text x="41" y="77" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11.0.0 · synthetic 100M · direct-tag AVX-512 · 7 processes per point</text>
+<text x="41" y="105" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Observed min–max and median wall time (s)</text>
+<line x1="352" y1="151" x2="352" y2="415" stroke="#dce5ef" stroke-width="1"/>
+<text x="352" y="425" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">0</text>
+<line x1="468" y1="151" x2="468" y2="415" stroke="#dce5ef" stroke-width="1"/>
+<text x="468" y="425" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">3</text>
+<line x1="583" y1="151" x2="583" y2="415" stroke="#dce5ef" stroke-width="1"/>
+<text x="583" y="425" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">6</text>
+<line x1="698" y1="151" x2="698" y2="415" stroke="#dce5ef" stroke-width="1"/>
+<text x="698" y="425" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">9</text>
+<line x1="814" y1="151" x2="814" y2="415" stroke="#dce5ef" stroke-width="1"/>
+<text x="814" y="425" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" dominant-baseline="hanging" text-anchor="middle">12</text>
+<text x="40" y="164" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 1 · partition-local</text>
+<line x1="455" y1="173" x2="456" y2="173" stroke="#136b85" stroke-width="2"/>
+<line x1="455" y1="169" x2="455" y2="177" stroke="#136b85" stroke-width="2"/>
+<line x1="456" y1="169" x2="456" y2="177" stroke="#136b85" stroke-width="2"/>
+<circle cx="455" cy="173" r="6" fill="#136b85"/>
+<text x="897" y="164" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">2.673</text>
+<text x="40" y="208" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 1 · shared Monitor lock</text>
+<line x1="470" y1="217" x2="474" y2="217" stroke="#2856a3" stroke-width="2"/>
+<line x1="470" y1="213" x2="470" y2="221" stroke="#2856a3" stroke-width="2"/>
+<line x1="474" y1="213" x2="474" y2="221" stroke="#2856a3" stroke-width="2"/>
+<circle cx="471" cy="217" r="6" fill="#2856a3"/>
+<text x="897" y="208" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">3.084</text>
+<text x="40" y="252" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 4 · partition-local</text>
+<line x1="375" y1="261" x2="379" y2="261" stroke="#a35221" stroke-width="2"/>
+<line x1="375" y1="257" x2="375" y2="265" stroke="#a35221" stroke-width="2"/>
+<line x1="379" y1="257" x2="379" y2="265" stroke="#a35221" stroke-width="2"/>
+<circle cx="377" cy="261" r="6" fill="#a35221"/>
+<text x="897" y="252" fill="#a35221" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">0.638</text>
+<text x="40" y="296" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 4 · shared Monitor lock</text>
+<line x1="751" y1="305" x2="806" y2="305" stroke="#136b85" stroke-width="2"/>
+<line x1="751" y1="301" x2="751" y2="309" stroke="#136b85" stroke-width="2"/>
+<line x1="806" y1="301" x2="806" y2="309" stroke="#136b85" stroke-width="2"/>
+<circle cx="761" cy="305" r="6" fill="#136b85"/>
+<text x="897" y="296" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">10.635</text>
+<text x="40" y="340" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 8 · partition-local</text>
+<line x1="368" y1="349" x2="373" y2="349" stroke="#2856a3" stroke-width="2"/>
+<line x1="368" y1="345" x2="368" y2="353" stroke="#2856a3" stroke-width="2"/>
+<line x1="373" y1="345" x2="373" y2="353" stroke="#2856a3" stroke-width="2"/>
+<circle cx="368" cy="349" r="6" fill="#2856a3"/>
+<text x="897" y="340" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">0.427</text>
+<text x="40" y="384" fill="#162645" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">DOP 8 · shared Monitor lock</text>
+<line x1="727" y1="393" x2="804" y2="393" stroke="#a35221" stroke-width="2"/>
+<line x1="727" y1="389" x2="727" y2="397" stroke="#a35221" stroke-width="2"/>
+<line x1="804" y1="389" x2="804" y2="397" stroke="#a35221" stroke-width="2"/>
+<circle cx="748" cy="393" r="6" fill="#a35221"/>
+<text x="897" y="384" fill="#a35221" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="end">10.290</text>
+</svg>

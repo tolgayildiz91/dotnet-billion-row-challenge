@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img">
+<title>When worker pinning helped</title>
+<rect width="1400" height="760" fill="#ffffff"/>
+<text x="68" y="42" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#17233b">When worker pinning helped</text>
+<text x="68" y="109" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#4d617c">Paired pinned / unpinned wall time · 1 billion rows</text>
+<path d="M68 690L1330 690" stroke="#d9e2ee" stroke-width="2"/>
+<text x="68" y="712" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#4d617c">Sources: finalists, pinned-confirm and subsecond-confirm · 10 blocks per comparison</text>
+<path d="M510 183L510 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="488" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.88</text>
+<path d="M603 183L603 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="581" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.90</text>
+<path d="M696 183L696 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="674" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.92</text>
+<path d="M789 183L789 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="767" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.94</text>
+<path d="M882 183L882 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="860" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.96</text>
+<path d="M975 183L975 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="953" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">0.98</text>
+<path d="M1068 183L1068 610" stroke="#8b5667" stroke-width="3"/>
+<text x="1046" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">1.00</text>
+<path d="M1161 183L1161 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="1139" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">1.02</text>
+<path d="M1254 183L1254 610" stroke="#d9e2ee" stroke-width="1"/>
+<text x="1232" y="628" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#17233b">1.04</text>
+<text x="68" y="230" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#17233b">Direct tag · DOP 16</text>
+<path d="M999 244L1214 244" stroke="#007782" stroke-width="5"/>
+<path d="M999 234L999 254" stroke="#007782" stroke-width="3"/>
+<path d="M1214 234L1214 254" stroke="#007782" stroke-width="3"/>
+<circle cx="1126" cy="244" r="11" fill="#6742ba"/>
+<text x="1099" y="201" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#17233b">1.012</text>
+<text x="68" y="330" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#17233b">Direct tag · DOP 32</text>
+<path d="M736 344L1101 344" stroke="#007782" stroke-width="5"/>
+<path d="M736 334L736 354" stroke="#007782" stroke-width="3"/>
+<path d="M1101 334L1101 354" stroke="#007782" stroke-width="3"/>
+<circle cx="834" cy="344" r="11" fill="#6742ba"/>
+<text x="807" y="301" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#17233b">0.950</text>
+<text x="68" y="430" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#17233b">Direct tag · separate confirmation</text>
+<path d="M655 444L831 444" stroke="#007782" stroke-width="5"/>
+<path d="M655 434L655 454" stroke="#007782" stroke-width="3"/>
+<path d="M831 434L831 454" stroke="#007782" stroke-width="3"/>
+<circle cx="769" cy="444" r="11" fill="#6742ba"/>
+<text x="742" y="401" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#17233b">0.936</text>
+<text x="68" y="530" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#17233b">Specialized · confirmation</text>
+<path d="M592 544L662 544" stroke="#007782" stroke-width="5"/>
+<path d="M592 534L592 554" stroke="#007782" stroke-width="3"/>
+<path d="M662 534L662 554" stroke="#007782" stroke-width="3"/>
+<circle cx="633" cy="544" r="11" fill="#6742ba"/>
+<text x="606" y="501" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#17233b">0.907</text>
+</svg>

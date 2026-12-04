@@ -1,0 +1,2869 @@
+{
+  "dataset": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 1000000000,
+    "bytes": 13285256115,
+    "uniqueStations": 512,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "86a122fb769190014e371aace02d302208a20d5524268f0ef20f16695bcd2603"
+  },
+  "canonicalSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+  "binarySha256": "5e93a4b74ee9915618becaeb120d94dde7eb44667959571721257ba492a45700",
+  "runtime": "11.0.0",
+  "medianStatistics": {
+    "discovery": {
+      "n": 10,
+      "median": 0.9528858500016213,
+      "min": 0.9202160999993794,
+      "max": 1.061442199999874,
+      "mean": 0.9800448600006348,
+      "sampleSd": 0.05125379770273021,
+      "cv": 0.05229739963403003,
+      "medianInterval": [
+        0.937027300002228,
+        1.0522740000014892,
+        0.978515625
+      ],
+      "underOneSecond": 6,
+      "rowsPerSecond": 1049443645.3204741,
+      "effectiveGBPerSecond": 13.94212760634172,
+      "medianAllocatedMiB": 68.05696487426758,
+      "medianPeakWorkingSetMiB": 75.18359375
+    },
+    "confirmation": {
+      "n": 10,
+      "median": 0.9583390500010864,
+      "min": 0.9397456000006059,
+      "max": 0.9866662999993423,
+      "mean": 0.9628190400006134,
+      "sampleSd": 0.01627337672596747,
+      "cv": 0.016901801948118,
+      "medianInterval": [
+        0.9477707000041846,
+        0.9843887000024552,
+        0.978515625
+      ],
+      "underOneSecond": 10,
+      "rowsPerSecond": 1043472036.3308438,
+      "effectiveGBPerSecond": 13.862793251495845,
+      "medianAllocatedMiB": 68.10132217407227,
+      "medianPeakWorkingSetMiB": 75.142578125
+    }
+  },
+  "mainSessions": {
+    "aggregation": {
+      "dataset": "100m",
+      "attempted": 42,
+      "valid": 42
+    },
+    "aggregation-diagnostics": {
+      "dataset": "100m",
+      "attempted": 18,
+      "valid": 18
+    },
+    "aggregation-fixed-mask": {
+      "dataset": "10m",
+      "attempted": 80,
+      "valid": 80
+    },
+    "alternate": {
+      "dataset": "upstream",
+      "attempted": 112,
+      "valid": 112
+    },
+    "architecture": {
+      "dataset": "100m",
+      "attempted": 252,
+      "valid": 252
+    },
+    "architecture-diagnostics": {
+      "dataset": "1b",
+      "attempted": 75,
+      "valid": 75
+    },
+    "architecture-smoke": {
+      "dataset": "10m",
+      "attempted": 6,
+      "valid": 6
+    },
+    "confirm": {
+      "dataset": "1b",
+      "attempted": 280,
+      "valid": 280
+    },
+    "finalists": {
+      "dataset": "1b",
+      "attempted": 240,
+      "valid": 240
+    },
+    "hot-alternate": {
+      "dataset": "upstream",
+      "attempted": 42,
+      "valid": 42
+    },
+    "hot-confirm": {
+      "dataset": "1b",
+      "attempted": 150,
+      "valid": 150
+    },
+    "hot-screen": {
+      "dataset": "100m",
+      "attempted": 140,
+      "valid": 140
+    },
+    "hot-smoke": {
+      "dataset": "10m",
+      "attempted": 6,
+      "valid": 6
+    },
+    "pinned-confirm": {
+      "dataset": "1b",
+      "attempted": 30,
+      "valid": 30
+    },
+    "scheduler-observation": {
+      "dataset": "100m",
+      "attempted": 20,
+      "valid": 20
+    },
+    "screen": {
+      "dataset": "100m",
+      "attempted": 250,
+      "valid": 250
+    },
+    "smoke": {
+      "dataset": "10m",
+      "attempted": 12,
+      "valid": 12
+    },
+    "subsecond-confirm": {
+      "dataset": "1b",
+      "attempted": 40,
+      "valid": 40
+    },
+    "topology": {
+      "dataset": "1b",
+      "attempted": 150,
+      "valid": 150
+    }
+  },
+  "historicalBaselineSeconds": 1.977061,
+  "historicalConfirmationReduction": 0.5152708742921506,
+  "controls": {
+    "scale": [
+      {
+        "session": "confirm",
+        "config": 14,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 1,
+        "maxWorkers": 1,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 13.751009350002278,
+        "min": 13.264559700000973,
+        "max": 14.030866299995978,
+        "mean": 13.720126339999842,
+        "sampleSd": 0.23375789560943444,
+        "cv": 0.017037590603516055,
+        "medianInterval": [
+          13.416732199999387,
+          13.90298089999851,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 15,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 2,
+        "maxWorkers": 2,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 8.173262750002323,
+        "min": 8.09585579999839,
+        "max": 8.256472699998994,
+        "mean": 8.176516609999817,
+        "sampleSd": 0.052443772180598,
+        "cv": 0.006413950424372607,
+        "medianInterval": [
+          8.114797300004284,
+          8.232620699993277,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 16,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 4,
+        "maxWorkers": 4,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 3.8349711500013655,
+        "min": 3.766304900003888,
+        "max": 3.977622299993527,
+        "mean": 3.8441329999994194,
+        "sampleSd": 0.05604685940714461,
+        "cv": 0.014579843987487705,
+        "medianInterval": [
+          3.8057552999962354,
+          3.8732851000022492,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 17,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 2.0380681499955244,
+        "min": 1.996346399995673,
+        "max": 2.0613378999987617,
+        "mean": 2.032309340000938,
+        "sampleSd": 0.022635898008146103,
+        "cv": 0.011138017998842467,
+        "medianInterval": [
+          2.010235699999612,
+          2.0601058000029298,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 18,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.2833739999987301,
+        "min": 1.238588799998979,
+        "max": 1.4540826000011293,
+        "mean": 1.3129395699994348,
+        "sampleSd": 0.06344762939291727,
+        "cv": 0.04832486646201438,
+        "medianInterval": [
+          1.2736509999958798,
+          1.3761512999990373,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 19,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1336502999984077,
+        "min": 1.0764759000012418,
+        "max": 1.2883941999971285,
+        "mean": 1.14524612999885,
+        "sampleSd": 0.055270251109389365,
+        "cv": 0.04826058753802108,
+        "medianInterval": [
+          1.116101499996148,
+          1.1625315999990562,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 21,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 28,
+        "maxWorkers": 28,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1347245499964629,
+        "min": 1.1177652999977,
+        "max": 1.339342299994314,
+        "mean": 1.1610204399970825,
+        "sampleSd": 0.06848688192288835,
+        "cv": 0.05898852385670355,
+        "medianInterval": [
+          1.119583399995463,
+          1.2035927999968408,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "topology": [
+      {
+        "session": "topology",
+        "config": 3,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "cores-32-8",
+        "mask": "0x55550000",
+        "n": 10,
+        "median": 2.029793850004353,
+        "min": 1.9739313000027323,
+        "max": 2.0854848999952083,
+        "mean": 2.024216390000947,
+        "sampleSd": 0.03580317587058453,
+        "cv": 0.01768742514260927,
+        "medianInterval": [
+          1.987461099997745,
+          2.070412300003227,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 7,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "cores-96-8",
+        "mask": "0x5555",
+        "n": 10,
+        "median": 2.0644145000005665,
+        "min": 2.0058227999979863,
+        "max": 2.1156360000022687,
+        "mean": 2.0674964500001805,
+        "sampleSd": 0.03449080058749079,
+        "cv": 0.01668239894075164,
+        "medianInterval": [
+          2.036937899996701,
+          2.114617500003078,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 8,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "physical",
+        "mask": "0x55555555",
+        "n": 10,
+        "median": 1.27621674999682,
+        "min": 1.2414846000028774,
+        "max": 1.3184504000018933,
+        "mean": 1.2745253000000958,
+        "sampleSd": 0.026557852805259616,
+        "cv": 0.020837446542063636,
+        "medianInterval": [
+          1.2470553999955882,
+          1.303810199999134,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 9,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1170771999968565,
+        "min": 1.1083533999990323,
+        "max": 1.1982530000022962,
+        "mean": 1.1383753099988099,
+        "sampleSd": 0.03486123827372589,
+        "cv": 0.030623677417742252,
+        "medianInterval": [
+          1.1097292999984347,
+          1.1790703999940888,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 10,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.279556550001871,
+        "min": 1.247424900000624,
+        "max": 1.425224500002514,
+        "mean": 1.304244949999702,
+        "sampleSd": 0.055672976282718056,
+        "cv": 0.04268598186462656,
+        "medianInterval": [
+          1.261955099995248,
+          1.36426709999796,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 11,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 2.0684386499997345,
+        "min": 2.0091287000032025,
+        "max": 2.2997576000052504,
+        "mean": 2.0831396400011726,
+        "sampleSd": 0.08222058560109666,
+        "cv": 0.039469550683145935,
+        "medianInterval": [
+          2.0221627999999328,
+          2.1141570000036154,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 12,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 2.046970549999969,
+        "min": 2.021887399998377,
+        "max": 2.1578551000056905,
+        "mean": 2.059929589999956,
+        "sampleSd": 0.04386493050533985,
+        "cv": 0.021294383418872482,
+        "medianInterval": [
+          2.022506000001158,
+          2.101772699999856,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 13,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "ccd-32",
+        "mask": "0xffff0000",
+        "n": 10,
+        "median": 1.5420513499957451,
+        "min": 1.5006009999997332,
+        "max": 1.6148701000056462,
+        "mean": 1.5448426299990388,
+        "sampleSd": 0.02999470263121682,
+        "cv": 0.019416024680284413,
+        "medianInterval": [
+          1.5225360999975237,
+          1.5598850000023958,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "topology",
+        "config": 14,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "ccd-96",
+        "mask": "0xffff",
+        "n": 10,
+        "median": 1.5460775999999896,
+        "min": 1.5077246000000741,
+        "max": 1.662805899999512,
+        "mean": 1.5640840300009586,
+        "sampleSd": 0.05144911820978497,
+        "cv": 0.03289408831170883,
+        "medianInterval": [
+          1.517149100000097,
+          1.6370823000033852,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "scheduler": [
+      {
+        "session": "finalists",
+        "config": 2,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "physical",
+        "mask": "0x55555555",
+        "n": 10,
+        "median": 1.303804899998795,
+        "min": 1.2877134999944246,
+        "max": 1.4052109000040218,
+        "mean": 1.3126443699999073,
+        "sampleSd": 0.03438920478955974,
+        "cv": 0.02619841716120122,
+        "medianInterval": [
+          1.2878989000018919,
+          1.319197200005874,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 3,
+        "parser": "opt-packed-tag-hit-v512-dedicated",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "physical",
+        "mask": "0x55555555",
+        "n": 10,
+        "median": 1.2927775499993004,
+        "min": 1.2661558000036166,
+        "max": 1.5827292000030866,
+        "mean": 1.3194269100007658,
+        "sampleSd": 0.09423443403974019,
+        "cv": 0.07142073071685759,
+        "medianInterval": [
+          1.268160200001148,
+          1.3278948000006494,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 4,
+        "parser": "opt-packed-tag-hit-v512-pinned",
+        "dataset": "1b",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "physical",
+        "mask": "0x55555555",
+        "n": 10,
+        "median": 1.309398900000815,
+        "min": 1.276633599998604,
+        "max": 1.4445286999980453,
+        "mean": 1.3216046699984871,
+        "sampleSd": 0.051141424159814056,
+        "cv": 0.038696461446275456,
+        "medianInterval": [
+          1.2877144999947632,
+          1.3757091999941622,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 9,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1472053500001493,
+        "min": 1.1234633999993093,
+        "max": 1.4856120999975246,
+        "mean": 1.2042530299993814,
+        "sampleSd": 0.11703573518004805,
+        "cv": 0.09718533585928213,
+        "medianInterval": [
+          1.1377118000018527,
+          1.3260808999984874,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 10,
+        "parser": "opt-packed-tag-hit-v512-dedicated",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1489262499999313,
+        "min": 1.1424580000020796,
+        "max": 1.314776899998833,
+        "mean": 1.1850380599993513,
+        "sampleSd": 0.0644585088162416,
+        "cv": 0.05439361906762462,
+        "medianInterval": [
+          1.1430040999985067,
+          1.2637844999990193,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 11,
+        "parser": "opt-packed-tag-hit-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0885627500028932,
+        "min": 1.0671093999990262,
+        "max": 1.3028775999991922,
+        "mean": 1.1353213499998673,
+        "sampleSd": 0.08677681065536488,
+        "cv": 0.0764336992829167,
+        "medianInterval": [
+          1.0721647000027588,
+          1.2727791999932379,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 12,
+        "parser": "opt-packed-tag-hit-v512-fixed-16777216",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.224205950002215,
+        "min": 1.1963520999997854,
+        "max": 1.3731531999947038,
+        "mean": 1.2486225200009358,
+        "sampleSd": 0.06451682492376337,
+        "cv": 0.051670399892927626,
+        "medianInterval": [
+          1.2142225000061444,
+          1.366347200004384,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 13,
+        "parser": "opt-packed-tag-hit-v512-dynamic-16777216",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1984168500021042,
+        "min": 1.1720129999957862,
+        "max": 1.3358213000028627,
+        "mean": 1.2191354099995806,
+        "sampleSd": 0.054712066762850065,
+        "cv": 0.04487776034892538,
+        "medianInterval": [
+          1.1821762999970815,
+          1.302805499995884,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 14,
+        "parser": "opt-packed-tag-hit-v512-fixed-4194304",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.2161264999958803,
+        "min": 1.1858705000049667,
+        "max": 1.341902400003164,
+        "mean": 1.2336894399988523,
+        "sampleSd": 0.054696764929659344,
+        "cv": 0.04433592698151832,
+        "medianInterval": [
+          1.1870216999959666,
+          1.3165675999989617,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 15,
+        "parser": "opt-packed-tag-hit-v512-dynamic-4194304",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.2025542999981553,
+        "min": 1.1767405999999028,
+        "max": 1.4515308999980334,
+        "mean": 1.2275725199993759,
+        "sampleSd": 0.0806419838318005,
+        "cv": 0.0656922361147686,
+        "medianInterval": [
+          1.1835552000047755,
+          1.2417988000015612,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 16,
+        "parser": "opt-packed-tag-hit-v512-dynamic-1048576",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.2537981000023137,
+        "min": 1.215057599998545,
+        "max": 1.4456984999997076,
+        "mean": 1.281166089999897,
+        "sampleSd": 0.07674285799443882,
+        "cv": 0.05990078772256999,
+        "medianInterval": [
+          1.2289102999930037,
+          1.397292200002994,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "finalists",
+        "config": 17,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 64,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1535379000015382,
+        "min": 1.1335939999989932,
+        "max": 1.334434100004728,
+        "mean": 1.1818060999998123,
+        "sampleSd": 0.0675236212399969,
+        "cv": 0.057135955923740475,
+        "medianInterval": [
+          1.1385875999985728,
+          1.269927599998482,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "lock100m": [
+      {
+        "session": "aggregation",
+        "config": 4,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "100m",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 7,
+        "median": 0.42740320000302745,
+        "min": 0.4141665999995894,
+        "max": 0.5466355000025942,
+        "mean": 0.4479243714293781,
+        "sampleSd": 0.046393408545193374,
+        "cv": 0.10357420025426767,
+        "medianInterval": [
+          0.4141665999995894,
+          0.5466355000025942,
+          0.984375
+        ],
+        "underOneSecond": 7
+      },
+      {
+        "session": "aggregation",
+        "config": 5,
+        "parser": "opt-packed-tag-hit-v512-locked",
+        "dataset": "100m",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 7,
+        "median": 10.289751299998898,
+        "min": 9.735353600000963,
+        "max": 11.740224399996805,
+        "mean": 10.601627428572101,
+        "sampleSd": 0.8344393757579768,
+        "cv": 0.07870861161458159,
+        "medianInterval": [
+          9.735353600000963,
+          11.740224399996805,
+          0.984375
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "lock10m": [
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 0,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "10m",
+        "partitions": 1,
+        "maxWorkers": 1,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.35701699999845005,
+        "min": 0.35240589999739313,
+        "max": 0.36286639999889303,
+        "mean": 0.3577967199984414,
+        "sampleSd": 0.003935093292145444,
+        "cv": 0.010998125673601998,
+        "medianInterval": [
+          0.35368510000262177,
+          0.36266259999683825,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 1,
+        "parser": "opt-packed-tag-hit-v512-locked",
+        "dataset": "10m",
+        "partitions": 1,
+        "maxWorkers": 1,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.4044559499998286,
+        "min": 0.39778219999425346,
+        "max": 0.4117324999970151,
+        "mean": 0.40377475999848683,
+        "sampleSd": 0.00513233074624444,
+        "cv": 0.012710875603674865,
+        "medianInterval": [
+          0.3980370999997831,
+          0.4108935999975074,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 2,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "10m",
+        "partitions": 2,
+        "maxWorkers": 2,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.263871699997253,
+        "min": 0.2609717000013916,
+        "max": 0.2689431999970111,
+        "mean": 0.2645293199995649,
+        "sampleSd": 0.002673499003177532,
+        "cv": 0.010106626377680665,
+        "medianInterval": [
+          0.2620801000011852,
+          0.2680484000011347,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 3,
+        "parser": "opt-packed-tag-hit-v512-locked",
+        "dataset": "10m",
+        "partitions": 2,
+        "maxWorkers": 2,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.5575711499986937,
+        "min": 0.547978199996578,
+        "max": 0.6046950000018114,
+        "mean": 0.5624339700014389,
+        "sampleSd": 0.016702708975304296,
+        "cv": 0.029697190899158465,
+        "medianInterval": [
+          0.5490731000027154,
+          0.5705506000012974,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 4,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "10m",
+        "partitions": 4,
+        "maxWorkers": 4,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.20216454999899724,
+        "min": 0.20102080000651767,
+        "max": 0.20633700000325916,
+        "mean": 0.20265109000101802,
+        "sampleSd": 0.001481555808765312,
+        "cv": 0.007310870169797109,
+        "medianInterval": [
+          0.20172550000279443,
+          0.20347999999648891,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 5,
+        "parser": "opt-packed-tag-hit-v512-locked",
+        "dataset": "10m",
+        "partitions": 4,
+        "maxWorkers": 4,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 1.324024700003065,
+        "min": 1.0975331000008737,
+        "max": 1.4669303000046057,
+        "mean": 1.3227133400010644,
+        "sampleSd": 0.12674829112888078,
+        "cv": 0.09582445968888374,
+        "medianInterval": [
+          1.229489299999841,
+          1.4437054000009084,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 6,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "10m",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 0.16418029999840655,
+        "min": 0.16055029999552062,
+        "max": 0.17074359999969602,
+        "mean": 0.16414538999961223,
+        "sampleSd": 0.002941647073847037,
+        "cv": 0.017920985011239038,
+        "medianInterval": [
+          0.16115130000252975,
+          0.16568070000357693,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      },
+      {
+        "session": "aggregation-fixed-mask",
+        "config": 7,
+        "parser": "opt-packed-tag-hit-v512-locked",
+        "dataset": "10m",
+        "partitions": 8,
+        "maxWorkers": 8,
+        "placement": "balanced-8",
+        "mask": "0x5500550",
+        "n": 10,
+        "median": 1.1799305999993521,
+        "min": 1.0525706999978865,
+        "max": 1.3929063999967184,
+        "mean": 1.2027570299993386,
+        "sampleSd": 0.1167674005311462,
+        "cv": 0.09708311622274235,
+        "medianInterval": [
+          1.095027699993807,
+          1.3373104000056628,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "parser": [
+      {
+        "session": "hot-confirm",
+        "config": 3,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.162951250000333,
+        "min": 1.1164790999973775,
+        "max": 1.2795079999996233,
+        "mean": 1.1804262899990134,
+        "sampleSd": 0.04916157343343678,
+        "cv": 0.04164730474909862,
+        "medianInterval": [
+          1.1460525000002235,
+          1.2254321000000346,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-confirm",
+        "config": 5,
+        "parser": "opt-packed-fast-tag-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0762931999997818,
+        "min": 1.003801699996984,
+        "max": 1.1848443999988376,
+        "mean": 1.087172119999741,
+        "sampleSd": 0.06535065580128882,
+        "cv": 0.06011068035970642,
+        "medianInterval": [
+          1.0214876000027289,
+          1.181332799998927,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-confirm",
+        "config": 6,
+        "parser": "opt-packed-fast-tag-v512-dedicated",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0515016999961517,
+        "min": 1.0347919999985606,
+        "max": 1.1926509999975679,
+        "mean": 1.0837484599986056,
+        "sampleSd": 0.06155680475657469,
+        "cv": 0.05679990055686344,
+        "medianInterval": [
+          1.0365394999971613,
+          1.188393200005521,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-confirm",
+        "config": 10,
+        "parser": "opt-packed-tag-hit-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0838229000000865,
+        "min": 1.0339014999990468,
+        "max": 1.2262761000019964,
+        "mean": 1.1145840800010773,
+        "sampleSd": 0.0658563570724723,
+        "cv": 0.05908603779125272,
+        "medianInterval": [
+          1.052192399998603,
+          1.1842026000012993,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-confirm",
+        "config": 12,
+        "parser": "opt-packed-fast-tag-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 0.9528858500016213,
+        "min": 0.9202160999993794,
+        "max": 1.061442199999874,
+        "mean": 0.9800448600006348,
+        "sampleSd": 0.05125379770273021,
+        "cv": 0.05229739963403003,
+        "medianInterval": [
+          0.937027300002228,
+          1.0522740000014892,
+          0.978515625
+        ],
+        "underOneSecond": 6
+      }
+    ],
+    "repeat": [
+      {
+        "session": "subsecond-confirm",
+        "config": 0,
+        "parser": "opt-packed-tag-hit-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0657537500010221,
+        "min": 1.047171400001389,
+        "max": 1.1853350999954273,
+        "mean": 1.0791873899994244,
+        "sampleSd": 0.03945003772268711,
+        "cv": 0.036555317536380916,
+        "medianInterval": [
+          1.0587688999949023,
+          1.0930006999988109,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "subsecond-confirm",
+        "config": 1,
+        "parser": "opt-packed-fast-tag-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0488423499955388,
+        "min": 1.0298177000004216,
+        "max": 1.080392900003062,
+        "mean": 1.0504209600003378,
+        "sampleSd": 0.013572114510988767,
+        "cv": 0.012920643273325774,
+        "medianInterval": [
+          1.040532400002121,
+          1.060604099999182,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "subsecond-confirm",
+        "config": 2,
+        "parser": "opt-packed-fast-tag-v512-dedicated",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0574272499979998,
+        "min": 1.0332944999972824,
+        "max": 1.089620200000354,
+        "mean": 1.0598687899990182,
+        "sampleSd": 0.02048851025904649,
+        "cv": 0.01933117613460952,
+        "medianInterval": [
+          1.038368099994841,
+          1.0858632000017678,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "subsecond-confirm",
+        "config": 3,
+        "parser": "opt-packed-fast-tag-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 0.9583390500010864,
+        "min": 0.9397456000006059,
+        "max": 0.9866662999993423,
+        "mean": 0.9628190400006134,
+        "sampleSd": 0.01627337672596747,
+        "cv": 0.016901801948118,
+        "medianInterval": [
+          0.9477707000041846,
+          0.9843887000024552,
+          0.978515625
+        ],
+        "underOneSecond": 10
+      }
+    ],
+    "alternate": [
+      {
+        "session": "hot-alternate",
+        "config": 0,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "upstream",
+        "partitions": 1,
+        "maxWorkers": 1,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 2.1132762000052026,
+        "min": 2.0854830000025686,
+        "max": 2.230580600000394,
+        "mean": 2.129893057143948,
+        "sampleSd": 0.048375994557236186,
+        "cv": 0.022712874899975186,
+        "medianInterval": [
+          2.0854830000025686,
+          2.230580600000394,
+          0.984375
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-alternate",
+        "config": 1,
+        "parser": "opt-packed-fast-tag-v512",
+        "dataset": "upstream",
+        "partitions": 1,
+        "maxWorkers": 1,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 2.0430075000040233,
+        "min": 2.01249370000005,
+        "max": 2.0540345999979763,
+        "mean": 2.037904871428119,
+        "sampleSd": 0.01619343449820843,
+        "cv": 0.007946118940704246,
+        "medianInterval": [
+          2.01249370000005,
+          2.0540345999979763,
+          0.984375
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "hot-alternate",
+        "config": 2,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "upstream",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 0.38736160000553355,
+        "min": 0.3842116999949212,
+        "max": 0.4064049000007799,
+        "mean": 0.39021035714436686,
+        "sampleSd": 0.007884899296577309,
+        "cv": 0.020206791419583252,
+        "medianInterval": [
+          0.3842116999949212,
+          0.4064049000007799,
+          0.984375
+        ],
+        "underOneSecond": 7
+      },
+      {
+        "session": "hot-alternate",
+        "config": 3,
+        "parser": "opt-packed-fast-tag-v512",
+        "dataset": "upstream",
+        "partitions": 16,
+        "maxWorkers": 16,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 0.3702060000068741,
+        "min": 0.3648814000043785,
+        "max": 0.3778448000011849,
+        "mean": 0.37075688571556903,
+        "sampleSd": 0.0047405697091571514,
+        "cv": 0.012786194651537615,
+        "medianInterval": [
+          0.3648814000043785,
+          0.3778448000011849,
+          0.984375
+        ],
+        "underOneSecond": 7
+      },
+      {
+        "session": "hot-alternate",
+        "config": 4,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "upstream",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 0.3528652000022703,
+        "min": 0.34639269999752287,
+        "max": 0.3776127999954042,
+        "mean": 0.35426451428377603,
+        "sampleSd": 0.01088667618922484,
+        "cv": 0.03073036036712472,
+        "medianInterval": [
+          0.34639269999752287,
+          0.3776127999954042,
+          0.984375
+        ],
+        "underOneSecond": 7
+      },
+      {
+        "session": "hot-alternate",
+        "config": 5,
+        "parser": "opt-packed-fast-tag-v512",
+        "dataset": "upstream",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 7,
+        "median": 0.3363688999961596,
+        "min": 0.3302473000003374,
+        "max": 0.34122999999817694,
+        "mean": 0.335697228571267,
+        "sampleSd": 0.003678194120696509,
+        "cv": 0.010956879615452783,
+        "medianInterval": [
+          0.3302473000003374,
+          0.34122999999817694,
+          0.984375
+        ],
+        "underOneSecond": 7
+      }
+    ],
+    "pinnedDirectTag": [
+      {
+        "session": "pinned-confirm",
+        "config": 1,
+        "parser": "opt-packed-tag-hit-v512-pinned",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.0528112499996496,
+        "min": 1.0374168999987887,
+        "max": 1.065281800001685,
+        "mean": 1.0517587500005903,
+        "sampleSd": 0.010517097710355638,
+        "cv": 0.009999534313690982,
+        "medianInterval": [
+          1.0377390000066953,
+          1.0652133999974467,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "pinned-confirm",
+        "config": 2,
+        "parser": "opt-packed-tag-hit-v512-dedicated",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.124199050002062,
+        "min": 1.1029625000010128,
+        "max": 1.1731603000007453,
+        "mean": 1.1270269600005123,
+        "sampleSd": 0.020544122571897295,
+        "cv": 0.01822859904956307,
+        "medianInterval": [
+          1.1078883000009228,
+          1.1387948999981745,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ],
+    "parserParity": [
+      {
+        "session": "confirm",
+        "config": 11,
+        "parser": "opt-packed-suffix-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.146241150003334,
+        "min": 1.1238306000013836,
+        "max": 1.2333536000005552,
+        "mean": 1.1553919000012685,
+        "sampleSd": 0.0317725013669953,
+        "cv": 0.027499328467648437,
+        "medianInterval": [
+          1.1367564999964088,
+          1.1865267000030144,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      },
+      {
+        "session": "confirm",
+        "config": 19,
+        "parser": "opt-packed-tag-hit-v512",
+        "dataset": "1b",
+        "partitions": 32,
+        "maxWorkers": 32,
+        "placement": "default",
+        "mask": "0xffffffff",
+        "n": 10,
+        "median": 1.1336502999984077,
+        "min": 1.0764759000012418,
+        "max": 1.2883941999971285,
+        "mean": 1.14524612999885,
+        "sampleSd": 0.055270251109389365,
+        "cv": 0.04826058753802108,
+        "medianInterval": [
+          1.116101499996148,
+          1.1625315999990562,
+          0.978515625
+        ],
+        "underOneSecond": 0
+      }
+    ]
+  },
+  "paired": {
+    "dop32Over28": {
+      "session": "confirm",
+      "numeratorConfig": 19,
+      "denominatorConfig": 21,
+      "n": 10,
+      "median": 0.998181217039322,
+      "interval": [
+        0.9604529013794573,
+        1.0247871872393841,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.0764759000012418,
+          "denominatorSeconds": 1.120800299999246
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.1444931000005454,
+          "denominatorSeconds": 1.1177652999977
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.116101499996148,
+          "denominatorSeconds": 1.119583399995463
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.1333694999993895,
+          "denominatorSeconds": 1.339342299994314
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.1478060000008554,
+          "denominatorSeconds": 1.1370552999942447
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.1625315999990562,
+          "denominatorSeconds": 1.1344126999974833
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.1236561999976402,
+          "denominatorSeconds": 1.1350363999954425
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1257021999990684,
+          "denominatorSeconds": 1.1262963999979547
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.133931099997426,
+          "denominatorSeconds": 1.176319500002137
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.2883941999971285,
+          "denominatorSeconds": 1.2035927999968408
+        }
+      ]
+    },
+    "sameParserParallelForOverDedicated": {
+      "session": "finalists",
+      "numeratorConfig": 9,
+      "denominatorConfig": 10,
+      "n": 10,
+      "median": 0.9952801960691755,
+      "interval": [
+        0.9423763833985938,
+        1.049293530660897,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.2390146999969147,
+          "denominatorSeconds": 1.314776899998833
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.1561004999966826,
+          "denominatorSeconds": 1.246723700001894
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.4856120999975246,
+          "denominatorSeconds": 1.1424580000020796
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.1429895000037504,
+          "denominatorSeconds": 1.1545217000020784
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.1383738000004087,
+          "denominatorSeconds": 1.1438751999958185
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.3260808999984874,
+          "denominatorSeconds": 1.2637844999990193
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.1514211999965482,
+          "denominatorSeconds": 1.1470451999994111
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1234633999993093,
+          "denominatorSeconds": 1.1508073000004515
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.1377118000018527,
+          "denominatorSeconds": 1.1430040999985067
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.1417624000023352,
+          "denominatorSeconds": 1.1433839999954216
+        }
+      ]
+    },
+    "pinnedOverDedicated": {
+      "session": "finalists",
+      "numeratorConfig": 11,
+      "denominatorConfig": 10,
+      "n": 10,
+      "median": 0.9497665569397991,
+      "interval": [
+        0.9286656976658201,
+        1.007117273549585,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.1764098999992711,
+          "denominatorSeconds": 1.314776899998833
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.3028775999991922,
+          "denominatorSeconds": 1.246723700001894
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.0759987999990699,
+          "denominatorSeconds": 1.1424580000020796
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.0721647000027588,
+          "denominatorSeconds": 1.1545217000020784
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.0879056000048877,
+          "denominatorSeconds": 1.1438751999958185
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.2727791999932379,
+          "denominatorSeconds": 1.2637844999990193
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.0892199000008986,
+          "denominatorSeconds": 1.1470451999994111
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1225959000003058,
+          "denominatorSeconds": 1.1508073000004515
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.0671093999990262,
+          "denominatorSeconds": 1.1430040999985067
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.0861525000000256,
+          "denominatorSeconds": 1.1433839999954216
+        }
+      ]
+    },
+    "pinned16OverDedicated": {
+      "session": "finalists",
+      "numeratorConfig": 4,
+      "denominatorConfig": 3,
+      "n": 10,
+      "median": 1.0124739136215162,
+      "interval": [
+        0.9853103402740303,
+        1.0315397204629086,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.4445286999980453,
+          "denominatorSeconds": 1.3278948000006494
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.3757091999941622,
+          "denominatorSeconds": 1.5827292000030866
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.3060899999982212,
+          "denominatorSeconds": 1.2661558000036166
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.3170533999946201,
+          "denominatorSeconds": 1.2959577000001445
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.276633599998604,
+          "denominatorSeconds": 1.2956665000019711
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.2919132999959402,
+          "denominatorSeconds": 1.268160200001148
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.312707800003409,
+          "denominatorSeconds": 1.2776370999999926
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.3146476000038092,
+          "denominatorSeconds": 1.3033479000005173
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.289048600003298,
+          "denominatorSeconds": 1.2868312999999034
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.2877144999947632,
+          "denominatorSeconds": 1.2898885999966296
+        }
+      ]
+    },
+    "pinnedDirectTagConfirmation": {
+      "session": "pinned-confirm",
+      "numeratorConfig": 1,
+      "denominatorConfig": 2,
+      "n": 10,
+      "median": 0.9356350720146545,
+      "interval": [
+        0.9112606668754477,
+        0.9491128244200273,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.0652133999974467,
+          "denominatorSeconds": 1.1731603000007453
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.0507909000007203,
+          "denominatorSeconds": 1.1078883000009228
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.0586879000038607,
+          "denominatorSeconds": 1.1154500000047847
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.0417851000020164,
+          "denominatorSeconds": 1.1029625000010128
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.0587845999980345,
+          "denominatorSeconds": 1.1145808000001125
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.0374168999987887,
+          "denominatorSeconds": 1.1151708000033977
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.065281800001685,
+          "denominatorSeconds": 1.1329480999993393
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.054831599998579,
+          "denominatorSeconds": 1.1330140999998548
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.0470562999980757,
+          "denominatorSeconds": 1.1362997999967774
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.0377390000066953,
+          "denominatorSeconds": 1.1387948999981745
+        }
+      ]
+    },
+    "fixedDynamic4MiB": {
+      "session": "finalists",
+      "numeratorConfig": 15,
+      "denominatorConfig": 14,
+      "n": 10,
+      "median": 0.9945449656087862,
+      "interval": [
+        0.9628098524692493,
+        1.0153816395148572,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.2417988000015612,
+          "denominatorSeconds": 1.341902400003164
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.4515308999980334,
+          "denominatorSeconds": 1.3165675999989617
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.2157403999954113,
+          "denominatorSeconds": 1.1973235999976168
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.1952797999983886,
+          "denominatorSeconds": 1.1942424000008032
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.2042470999949728,
+          "denominatorSeconds": 1.1870216999959666
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.2017238000044017,
+          "denominatorSeconds": 1.2481423999997787
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.2022883999961778,
+          "denominatorSeconds": 1.2335707999955048
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1835552000047755,
+          "denominatorSeconds": 1.2255578999975114
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.1767405999999028,
+          "denominatorSeconds": 1.1858705000049667
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.202820200000133,
+          "denominatorSeconds": 1.2066950999942492
+        }
+      ]
+    },
+    "fixedDynamic16MiB": {
+      "session": "finalists",
+      "numeratorConfig": 13,
+      "denominatorConfig": 12,
+      "n": 10,
+      "median": 0.9810528874769237,
+      "interval": [
+        0.948769226915765,
+        0.9969298872249074,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.1821762999970815,
+          "denominatorSeconds": 1.366347200004384
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.3358213000028627,
+          "denominatorSeconds": 1.2281984000001103
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.20385399999941,
+          "denominatorSeconds": 1.224325900002441
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.2106678999989526,
+          "denominatorSeconds": 1.2144219999972847
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.1922182999987854,
+          "denominatorSeconds": 1.2180074999996577
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.302805499995884,
+          "denominatorSeconds": 1.3731531999947038
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.2104946999970707,
+          "denominatorSeconds": 1.2142225000061444
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1720129999957862,
+          "denominatorSeconds": 1.2271104000028572
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.1929797000047984,
+          "denominatorSeconds": 1.2240860000019893
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.1883234000051743,
+          "denominatorSeconds": 1.1963520999997854
+        }
+      ]
+    },
+    "smt32": {
+      "session": "topology",
+      "numeratorConfig": 13,
+      "denominatorConfig": 3,
+      "n": 10,
+      "median": 0.7608866924786926,
+      "interval": [
+        0.7550341488451955,
+        0.7733586776776558,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.5006009999997332,
+          "denominatorSeconds": 1.987461099997745
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.5598850000023958,
+          "denominatorSeconds": 2.0316940000047907
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.6148701000056462,
+          "denominatorSeconds": 2.0854848999952083
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.5225360999975237,
+          "denominatorSeconds": 1.9974531000043498
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.5390683000005083,
+          "denominatorSeconds": 1.9971323999998276
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.526556899996649,
+          "denominatorSeconds": 1.9739313000027323
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.539674699997704,
+          "denominatorSeconds": 2.027893700003915
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.5556798999969033,
+          "denominatorSeconds": 2.070412300003227
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.5444279999937862,
+          "denominatorSeconds": 2.036394599999767
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.5451262999995379,
+          "denominatorSeconds": 2.0343064999979106
+        }
+      ]
+    },
+    "smt96": {
+      "session": "topology",
+      "numeratorConfig": 14,
+      "denominatorConfig": 7,
+      "n": 10,
+      "median": 0.7557810007657003,
+      "interval": [
+        0.7329508095832995,
+        0.785960297517025,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.5419703000006848,
+          "denominatorSeconds": 2.114617500003078
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.5943964000034612,
+          "denominatorSeconds": 2.0781752999973833
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.5501848999992944,
+          "denominatorSeconds": 2.036937899996701
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.5077246000000741,
+          "denominatorSeconds": 2.052560700001777
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.5378074000036577,
+          "denominatorSeconds": 2.0489753000001656
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.517149100000097,
+          "denominatorSeconds": 2.0699193999971612
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.5314839999991818,
+          "denominatorSeconds": 2.0058227999979863
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.662805899999512,
+          "denominatorSeconds": 2.1156360000022687
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.5602354000002379,
+          "denominatorSeconds": 2.093410000001313
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.6370823000033852,
+          "denominatorSeconds": 2.0589096000039717
+        }
+      ]
+    },
+    "physicalMaskOverDefaultDop16": {
+      "session": "topology",
+      "numeratorConfig": 8,
+      "denominatorConfig": 10,
+      "n": 10,
+      "median": 0.9822742681883322,
+      "interval": [
+        0.9341149544690749,
+        1.0092449006938569,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.3184504000018933,
+          "denominatorSeconds": 1.425224500002514
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.303810199999134,
+          "denominatorSeconds": 1.3074564000053215
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.291278800003056,
+          "denominatorSeconds": 1.247424900000624
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.2500912999967113,
+          "denominatorSeconds": 1.2645410999975866
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.2414846000028774,
+          "denominatorSeconds": 1.276040999997349
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.250460800001747,
+          "denominatorSeconds": 1.2807434999995166
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.2470553999955882,
+          "denominatorSeconds": 1.261955099995248
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.2780511999953887,
+          "denominatorSeconds": 1.336426299996674
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.2901880000063102,
+          "denominatorSeconds": 1.2783696000042255
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.2743822999982513,
+          "denominatorSeconds": 1.36426709999796
+        }
+      ]
+    },
+    "monitorOverLocal100m": {
+      "session": "aggregation",
+      "numeratorConfig": 5,
+      "denominatorConfig": 4,
+      "n": 7,
+      "median": 23.290336333026858,
+      "interval": [
+        21.0019958453985,
+        26.37187543444819,
+        0.984375
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 11.740224399996805,
+          "denominatorSeconds": 0.45478430000366643
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 11.140289800001483,
+          "denominatorSeconds": 0.42243069999676663
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 9.808164300004137,
+          "denominatorSeconds": 0.42740320000302745
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 10.017172100000607,
+          "denominatorSeconds": 0.45205060000444064
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 9.735353600000963,
+          "denominatorSeconds": 0.41799969999556197
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 11.480436500001815,
+          "denominatorSeconds": 0.5466355000025942
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 10.289751299998898,
+          "denominatorSeconds": 0.4141665999995894
+        }
+      ]
+    },
+    "parserPinnedDiscovery": {
+      "session": "hot-confirm",
+      "numeratorConfig": 12,
+      "denominatorConfig": 10,
+      "n": 10,
+      "median": 0.8916257957984008,
+      "interval": [
+        0.8551681950356633,
+        0.9076494145749235,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 0.9202160999993794,
+          "denominatorSeconds": 1.0339014999990468
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 0.9523370000024443,
+          "denominatorSeconds": 1.084279599999718
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 0.9534347000007983,
+          "denominatorSeconds": 1.0674259000006714
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.0126923999996507,
+          "denominatorSeconds": 1.1842026000012993
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.061442199999874,
+          "denominatorSeconds": 1.1767207000011695
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.0522740000014892,
+          "denominatorSeconds": 1.1593397000033292
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 0.9461827999984962,
+          "denominatorSeconds": 1.2262761000019964
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 0.937027300002228,
+          "denominatorSeconds": 1.0781361000044853
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 0.9458807999981218,
+          "denominatorSeconds": 1.052192399998603
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.0189613000038662,
+          "denominatorSeconds": 1.0833662000004551
+        }
+      ]
+    },
+    "parserPinnedConfirmation": {
+      "session": "subsecond-confirm",
+      "numeratorConfig": 3,
+      "denominatorConfig": 0,
+      "n": 10,
+      "median": 0.8963305790908871,
+      "interval": [
+        0.8811907439787785,
+        0.9097608366227758,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 0.9564622000034433,
+          "denominatorSeconds": 1.0625093000053312
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 0.9477707000041846,
+          "denominatorSeconds": 1.0720989999972517
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 0.956732099999499,
+          "denominatorSeconds": 1.068998199996713
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 0.9843887000024552,
+          "denominatorSeconds": 1.0820301999992807
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 0.9599460000026738,
+          "denominatorSeconds": 1.0587688999949023
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 0.9512544999961392,
+          "denominatorSeconds": 1.0596798000042327
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 0.9397456000006059,
+          "denominatorSeconds": 1.0622813000009046
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 0.9820821999965119,
+          "denominatorSeconds": 1.047171400001389
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 0.9631421000012779,
+          "denominatorSeconds": 1.0930006999988109
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 0.9866662999993423,
+          "denominatorSeconds": 1.1853350999954273
+        }
+      ]
+    },
+    "parserParallelFor": {
+      "session": "hot-confirm",
+      "numeratorConfig": 5,
+      "denominatorConfig": 3,
+      "n": 10,
+      "median": 0.9097036412191115,
+      "interval": [
+        0.8913096040561228,
+        0.9640132651975525,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.003801699996984,
+          "denominatorSeconds": 1.1164790999973775
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.0465514000024996,
+          "denominatorSeconds": 1.1582529000006616
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.0831981000010273,
+          "denominatorSeconds": 1.1469559999968624
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.1848443999988376,
+          "denominatorSeconds": 1.2205523999946308
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.101281100003689,
+          "denominatorSeconds": 1.2795079999996233
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.181332799998927,
+          "denominatorSeconds": 1.2254321000000346
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.1472281999958795,
+          "denominatorSeconds": 1.195145700003195
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.0326075999983004,
+          "denominatorSeconds": 1.1482345999975223
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.0214876000027289,
+          "denominatorSeconds": 1.1460525000002235
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.0693882999985362,
+          "denominatorSeconds": 1.1676496000000043
+        }
+      ]
+    },
+    "confirmPinnedOverDedicated": {
+      "session": "subsecond-confirm",
+      "numeratorConfig": 3,
+      "denominatorConfig": 2,
+      "n": 10,
+      "median": 0.9065636206145438,
+      "interval": [
+        0.8975906157687806,
+        0.9127502087254928,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 0.9564622000034433,
+          "denominatorSeconds": 1.089620200000354
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 0.9477707000041846,
+          "denominatorSeconds": 1.038368099994841
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 0.956732099999499,
+          "denominatorSeconds": 1.0619177999979001
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 0.9843887000024552,
+          "denominatorSeconds": 1.0858632000017678
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 0.9599460000026738,
+          "denominatorSeconds": 1.0529366999980994
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 0.9512544999961392,
+          "denominatorSeconds": 1.0433917000045767
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 0.9397456000006059,
+          "denominatorSeconds": 1.0469645999983186
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 0.9820821999965119,
+          "denominatorSeconds": 1.0832851000013761
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 0.9631421000012779,
+          "denominatorSeconds": 1.0630459999956656
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 0.9866662999993423,
+          "denominatorSeconds": 1.0332944999972824
+        }
+      ]
+    },
+    "directTagOverStandardPacked": {
+      "session": "confirm",
+      "numeratorConfig": 19,
+      "denominatorConfig": 11,
+      "n": 10,
+      "median": 0.9898901040678083,
+      "interval": [
+        0.9556726367763533,
+        1.0344366846726054,
+        0.978515625
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 1.0764759000012418,
+          "denominatorSeconds": 1.1400520000024699
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 1.1444931000005454,
+          "denominatorSeconds": 1.1527788999956101
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 1.116101499996148,
+          "denominatorSeconds": 1.1403838000042015
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 1.1333694999993895,
+          "denominatorSeconds": 1.1453908000039519
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 1.1478060000008554,
+          "denominatorSeconds": 1.1470915000027162
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 1.1625315999990562,
+          "denominatorSeconds": 1.1238306000013836
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 1.1236561999976402,
+          "denominatorSeconds": 1.1477546000023722
+        },
+        {
+          "block": 8,
+          "numeratorSeconds": 1.1257021999990684,
+          "denominatorSeconds": 1.1367564999964088
+        },
+        {
+          "block": 9,
+          "numeratorSeconds": 1.133931099997426,
+          "denominatorSeconds": 1.1865267000030144
+        },
+        {
+          "block": 10,
+          "numeratorSeconds": 1.2883941999971285,
+          "denominatorSeconds": 1.2333536000005552
+        }
+      ]
+    },
+    "upstreamParserDop32": {
+      "session": "hot-alternate",
+      "numeratorConfig": 5,
+      "denominatorConfig": 4,
+      "n": 7,
+      "median": 0.9612742993832566,
+      "interval": [
+        0.8907772723812684,
+        0.9736687534984563,
+        0.984375
+      ],
+      "blocks": [
+        {
+          "block": 1,
+          "numeratorSeconds": 0.3363688999961596,
+          "denominatorSeconds": 0.3776127999954042
+        },
+        {
+          "block": 2,
+          "numeratorSeconds": 0.3329784000015934,
+          "denominatorSeconds": 0.34639269999752287
+        },
+        {
+          "block": 3,
+          "numeratorSeconds": 0.34122999999817694,
+          "denominatorSeconds": 0.35365720000118017
+        },
+        {
+          "block": 4,
+          "numeratorSeconds": 0.3376633000007132,
+          "denominatorSeconds": 0.34734049999678973
+        },
+        {
+          "block": 5,
+          "numeratorSeconds": 0.3335570999988704,
+          "denominatorSeconds": 0.3528652000022703
+        },
+        {
+          "block": 6,
+          "numeratorSeconds": 0.3302473000003374,
+          "denominatorSeconds": 0.3550113999954192
+        },
+        {
+          "block": 7,
+          "numeratorSeconds": 0.33783560000301804,
+          "denominatorSeconds": 0.34697179999784566
+        }
+      ]
+    }
+  },
+  "correctnessCategories": {
+    "parity": 192,
+    "coverage": 192,
+    "malformed": 48,
+    "overflow": 1,
+    "passed": 433,
+    "runtime": "11.0.0",
+    "pinnedWorkers": 32
+  },
+  "upstreamComparisonDataset": {
+    "generator": "gunnarmorling/1brc CreateMeasurements.java (unmodified)",
+    "generatorCommit": "db064194be375edc02d6dbcd21268ad40f7e2869",
+    "generatorPath": "src/main/java/dev/morling/onebrc/CreateMeasurements.java",
+    "generatorSha256": "efc83686387bfb2fd4b7d03c6e6248ff8828764758ae6dd32ea817a2207a093d",
+    "generatorLicense": "Apache-2.0",
+    "jdk": "openjdk version \"21.0.8\" 2025-07-15 LTS\nOpenJDK Runtime Environment Microsoft-11933218 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Microsoft-11933218 (build 21.0.8+9-LTS, mixed mode, sharing)",
+    "seed": null,
+    "seedNote": "ThreadLocalRandom seed is internal and was not exposed.",
+    "distribution": "Uniform station selection and station-specific Gaussian temperature (\u03c3 = 10 \u00b0C), rounded to tenths.",
+    "rows": 100000000,
+    "bytes": 1379543457,
+    "uniqueStations": 413,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "0cf6414ef252cf98dc0171b89b7b63f982180fe116e8e967a02b264a10ba8bc2",
+    "canonicalOutputSha256": "6ebeea813312dbdd5188f8baeaf0d687aca39aa28eb2bbcbdddc41c94d489b85"
+  },
+  "diagnostics": {
+    "parallelForMergeMedianSeconds": 0.0052934,
+    "parallelForCompletionSpanMedianSeconds": 0.10667009999999988,
+    "fileStreamOnly32MedianSeconds": 0.7882139000030293,
+    "matchedParser32MedianSeconds": 1.136024699997506
+  },
+  "scheduleSeeds": {
+    "hot-confirm": 20261203,
+    "subsecond-confirm": 20261203
+  },
+  "eventPipeProcessCount": 8,
+  "topology": {
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor          ",
+    "os": "Windows-11-10.0.26300-SP0",
+    "caches": [
+      {
+        "label": "l3-96",
+        "cacheMiB": 96.0,
+        "groupMask": "0xffff",
+        "coreMasks": [
+          "0x3",
+          "0xc",
+          "0x30",
+          "0xc0",
+          "0x300",
+          "0xc00",
+          "0x3000",
+          "0xc000"
+        ],
+        "selectedCoreMask": "0x300",
+        "selectedLogicalProcessor": 8
+      },
+      {
+        "label": "l3-32",
+        "cacheMiB": 32.0,
+        "groupMask": "0xffff0000",
+        "coreMasks": [
+          "0x30000",
+          "0xc0000",
+          "0x300000",
+          "0xc00000",
+          "0x3000000",
+          "0xc000000",
+          "0x30000000",
+          "0xc0000000"
+        ],
+        "selectedCoreMask": "0x3000000",
+        "selectedLogicalProcessor": 24
+      }
+    ],
+    "physicalCores": 16,
+    "processorGroups": 1
+  },
+  "runs": [
+    {
+      "series": "discovery",
+      "block": 1,
+      "position": 4,
+      "wallSeconds": 0.9202160999993794,
+      "allocatedBytes": 71389608,
+      "peakWorkingSetBytes": 79134720,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 2,
+      "position": 3,
+      "wallSeconds": 0.9523370000024443,
+      "allocatedBytes": 71405232,
+      "peakWorkingSetBytes": 78356480,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 3,
+      "position": 9,
+      "wallSeconds": 0.9534347000007983,
+      "allocatedBytes": 71380520,
+      "peakWorkingSetBytes": 78737408,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 4,
+      "position": 5,
+      "wallSeconds": 1.0126923999996507,
+      "allocatedBytes": 71310688,
+      "peakWorkingSetBytes": 78893056,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 5,
+      "position": 14,
+      "wallSeconds": 1.061442199999874,
+      "allocatedBytes": 71398384,
+      "peakWorkingSetBytes": 78983168,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 6,
+      "position": 3,
+      "wallSeconds": 1.0522740000014892,
+      "allocatedBytes": 71342504,
+      "peakWorkingSetBytes": 78872576,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 7,
+      "position": 14,
+      "wallSeconds": 0.9461827999984962,
+      "allocatedBytes": 71273520,
+      "peakWorkingSetBytes": 78659584,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 8,
+      "position": 2,
+      "wallSeconds": 0.937027300002228,
+      "allocatedBytes": 71270416,
+      "peakWorkingSetBytes": 79204352,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 9,
+      "position": 5,
+      "wallSeconds": 0.9458807999981218,
+      "allocatedBytes": 71412216,
+      "peakWorkingSetBytes": 78725120,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "discovery",
+      "block": 10,
+      "position": 1,
+      "wallSeconds": 1.0189613000038662,
+      "allocatedBytes": 71345280,
+      "peakWorkingSetBytes": 78798848,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 1,
+      "position": 1,
+      "wallSeconds": 0.9564622000034433,
+      "allocatedBytes": 71405200,
+      "peakWorkingSetBytes": 78802944,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 2,
+      "position": 4,
+      "wallSeconds": 0.9477707000041846,
+      "allocatedBytes": 71421752,
+      "peakWorkingSetBytes": 78749696,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 3,
+      "position": 1,
+      "wallSeconds": 0.956732099999499,
+      "allocatedBytes": 71423784,
+      "peakWorkingSetBytes": 78651392,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 4,
+      "position": 1,
+      "wallSeconds": 0.9843887000024552,
+      "allocatedBytes": 71333520,
+      "peakWorkingSetBytes": 78782464,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 5,
+      "position": 1,
+      "wallSeconds": 0.9599460000026738,
+      "allocatedBytes": 71405592,
+      "peakWorkingSetBytes": 78831616,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 6,
+      "position": 1,
+      "wallSeconds": 0.9512544999961392,
+      "allocatedBytes": 71429920,
+      "peakWorkingSetBytes": 78958592,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 7,
+      "position": 3,
+      "wallSeconds": 0.9397456000006059,
+      "allocatedBytes": 71421832,
+      "peakWorkingSetBytes": 78643200,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 8,
+      "position": 2,
+      "wallSeconds": 0.9820821999965119,
+      "allocatedBytes": 71411632,
+      "peakWorkingSetBytes": 78626816,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 9,
+      "position": 4,
+      "wallSeconds": 0.9631421000012779,
+      "allocatedBytes": 71407192,
+      "peakWorkingSetBytes": 79089664,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    },
+    {
+      "series": "confirmation",
+      "block": 10,
+      "position": 2,
+      "wallSeconds": 0.9866662999993423,
+      "allocatedBytes": 71332568,
+      "peakWorkingSetBytes": 79294464,
+      "rows": 1000000000,
+      "stations": 512,
+      "outputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3",
+      "correct": true
+    }
+  ]
+}

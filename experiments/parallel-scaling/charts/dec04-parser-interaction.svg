@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 610" role="img">
+<rect width="940" height="610" fill="#f5f8fc"/>
+<text x="40" y="30" fill="#162645" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" dominant-baseline="hanging" text-anchor="start">Parser and parallelism interaction</text>
+<text x="41" y="77" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="19" font-weight="400" dominant-baseline="hanging" text-anchor="start">.NET 11.0.0 · synthetic 100M · default placement · 5 processes per point</text>
+<text x="41" y="105" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="start">Median wall time (s)</text>
+<line x1="99" y1="495" x2="881" y2="495" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="486" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0</text>
+<line x1="99" y1="418" x2="881" y2="418" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="409" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">0.6</text>
+<line x1="99" y1="340" x2="881" y2="340" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="331" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">1.2</text>
+<line x1="99" y1="262" x2="881" y2="262" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="253" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">1.8</text>
+<line x1="99" y1="185" x2="881" y2="185" stroke="#dce5ef" stroke-width="1"/>
+<text x="85" y="176" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="end">2.4</text>
+<text x="99" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">1</text>
+<text x="124" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">2</text>
+<text x="175" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">4</text>
+<text x="276" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">8</text>
+<text x="477" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">16</text>
+<text x="881" y="510" fill="#49627d" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" dominant-baseline="hanging" text-anchor="middle">32</text>
+<circle cx="48" cy="147" r="4" fill="#136b85"/>
+<text x="62" y="138" fill="#136b85" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Buffered UTF-8</text>
+<line x1="99" y1="204" x2="124" y2="333" stroke="#136b85" stroke-width="3"/>
+<line x1="124" y1="333" x2="175" y2="397" stroke="#136b85" stroke-width="3"/>
+<line x1="175" y1="397" x2="276" y2="429" stroke="#136b85" stroke-width="3"/>
+<line x1="276" y1="429" x2="477" y2="444" stroke="#136b85" stroke-width="3"/>
+<line x1="477" y1="444" x2="881" y2="447" stroke="#136b85" stroke-width="3"/>
+<circle cx="99" cy="204" r="5" fill="#136b85"/>
+<circle cx="124" cy="333" r="5" fill="#136b85"/>
+<circle cx="175" cy="397" r="5" fill="#136b85"/>
+<circle cx="276" cy="429" r="5" fill="#136b85"/>
+<circle cx="477" cy="444" r="5" fill="#136b85"/>
+<circle cx="881" cy="447" r="5" fill="#136b85"/>
+<circle cx="338" cy="147" r="4" fill="#2856a3"/>
+<text x="352" y="138" fill="#2856a3" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Packed AVX-512</text>
+<line x1="99" y1="290" x2="124" y2="376" stroke="#2856a3" stroke-width="3"/>
+<line x1="124" y1="376" x2="175" y2="418" stroke="#2856a3" stroke-width="3"/>
+<line x1="175" y1="418" x2="276" y2="443" stroke="#2856a3" stroke-width="3"/>
+<line x1="276" y1="443" x2="477" y2="452" stroke="#2856a3" stroke-width="3"/>
+<line x1="477" y1="452" x2="881" y2="454" stroke="#2856a3" stroke-width="3"/>
+<circle cx="99" cy="290" r="5" fill="#2856a3"/>
+<circle cx="124" cy="376" r="5" fill="#2856a3"/>
+<circle cx="175" cy="418" r="5" fill="#2856a3"/>
+<circle cx="276" cy="443" r="5" fill="#2856a3"/>
+<circle cx="477" cy="452" r="5" fill="#2856a3"/>
+<circle cx="881" cy="454" r="5" fill="#2856a3"/>
+<circle cx="628" cy="147" r="4" fill="#a35221"/>
+<text x="642" y="138" fill="#a35221" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Direct-tag AVX-512</text>
+<line x1="99" y1="297" x2="124" y2="380" stroke="#a35221" stroke-width="3"/>
+<line x1="124" y1="380" x2="175" y2="420" stroke="#a35221" stroke-width="3"/>
+<line x1="175" y1="420" x2="276" y2="444" stroke="#a35221" stroke-width="3"/>
+<line x1="276" y1="444" x2="477" y2="453" stroke="#a35221" stroke-width="3"/>
+<line x1="477" y1="453" x2="881" y2="458" stroke="#a35221" stroke-width="3"/>
+<circle cx="99" cy="297" r="5" fill="#a35221"/>
+<circle cx="124" cy="380" r="5" fill="#a35221"/>
+<circle cx="175" cy="420" r="5" fill="#a35221"/>
+<circle cx="276" cy="444" r="5" fill="#a35221"/>
+<circle cx="477" cy="453" r="5" fill="#a35221"/>
+<circle cx="881" cy="458" r="5" fill="#a35221"/>
+<circle cx="48" cy="169" r="4" fill="#7852a1"/>
+<text x="62" y="160" fill="#7852a1" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Packed AVX2</text>
+<line x1="99" y1="287" x2="124" y2="379" stroke="#7852a1" stroke-width="3"/>
+<line x1="124" y1="379" x2="175" y2="418" stroke="#7852a1" stroke-width="3"/>
+<line x1="175" y1="418" x2="276" y2="442" stroke="#7852a1" stroke-width="3"/>
+<line x1="276" y1="442" x2="477" y2="452" stroke="#7852a1" stroke-width="3"/>
+<line x1="477" y1="452" x2="881" y2="455" stroke="#7852a1" stroke-width="3"/>
+<circle cx="99" cy="287" r="5" fill="#7852a1"/>
+<circle cx="124" cy="379" r="5" fill="#7852a1"/>
+<circle cx="175" cy="418" r="5" fill="#7852a1"/>
+<circle cx="276" cy="442" r="5" fill="#7852a1"/>
+<circle cx="477" cy="452" r="5" fill="#7852a1"/>
+<circle cx="881" cy="455" r="5" fill="#7852a1"/>
+<circle cx="338" cy="169" r="4" fill="#297a48"/>
+<text x="352" y="160" fill="#297a48" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Branched + AVX-512</text>
+<line x1="99" y1="289" x2="124" y2="372" stroke="#297a48" stroke-width="3"/>
+<line x1="124" y1="372" x2="175" y2="414" stroke="#297a48" stroke-width="3"/>
+<line x1="175" y1="414" x2="276" y2="438" stroke="#297a48" stroke-width="3"/>
+<line x1="276" y1="438" x2="477" y2="450" stroke="#297a48" stroke-width="3"/>
+<line x1="477" y1="450" x2="881" y2="453" stroke="#297a48" stroke-width="3"/>
+<circle cx="99" cy="289" r="5" fill="#297a48"/>
+<circle cx="124" cy="372" r="5" fill="#297a48"/>
+<circle cx="175" cy="414" r="5" fill="#297a48"/>
+<circle cx="276" cy="438" r="5" fill="#297a48"/>
+<circle cx="477" cy="450" r="5" fill="#297a48"/>
+<circle cx="881" cy="453" r="5" fill="#297a48"/>
+<circle cx="628" cy="169" r="4" fill="#6f7e8e"/>
+<text x="642" y="160" fill="#6f7e8e" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" dominant-baseline="hanging" text-anchor="start">Packed BCL scan</text>
+<line x1="99" y1="263" x2="124" y2="366" stroke="#6f7e8e" stroke-width="3"/>
+<line x1="124" y1="366" x2="175" y2="414" stroke="#6f7e8e" stroke-width="3"/>
+<line x1="175" y1="414" x2="276" y2="440" stroke="#6f7e8e" stroke-width="3"/>
+<line x1="276" y1="440" x2="477" y2="451" stroke="#6f7e8e" stroke-width="3"/>
+<line x1="477" y1="451" x2="881" y2="453" stroke="#6f7e8e" stroke-width="3"/>
+<circle cx="99" cy="263" r="5" fill="#6f7e8e"/>
+<circle cx="124" cy="366" r="5" fill="#6f7e8e"/>
+<circle cx="175" cy="414" r="5" fill="#6f7e8e"/>
+<circle cx="276" cy="440" r="5" fill="#6f7e8e"/>
+<circle cx="477" cy="451" r="5" fill="#6f7e8e"/>
+<circle cx="881" cy="453" r="5" fill="#6f7e8e"/>
+<text x="881" y="553" fill="#162645" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" dominant-baseline="hanging" text-anchor="end">Requested partitions / DOP limit</text>
+</svg>

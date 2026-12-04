@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img">
+<title>Twenty processes around one second</title>
+<rect width="1400" height="760" fill="#ffffff"/>
+<text x="68" y="42" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#17233b">Twenty processes around one second</text>
+<text x="68" y="109" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="27" font-weight="400" fill="#4d617c">Wall-clock seconds by block · 1 billion rows per process</text>
+<path d="M68 690L1330 690" stroke="#d9e2ee" stroke-width="2"/>
+<text x="68" y="712" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#4d617c">Source: hot-confirm and subsecond-confirm · Canonical output matched in all 20 runs</text>
+<path d="M165 595L1280 595" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="583" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">0.90</text>
+<path d="M165 548L1280 548" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="536" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">0.92</text>
+<path d="M165 502L1280 502" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="490" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">0.94</text>
+<path d="M165 455L1280 455" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="443" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">0.96</text>
+<path d="M165 408L1280 408" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="396" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">0.98</text>
+<path d="M165 362L1280 362" stroke="#a04829" stroke-width="3"/>
+<text x="82" y="350" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="700" fill="#17233b">1.00</text>
+<path d="M165 315L1280 315" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="303" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">1.02</text>
+<path d="M165 268L1280 268" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="256" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">1.04</text>
+<path d="M165 222L1280 222" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="210" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">1.06</text>
+<path d="M165 175L1280 175" stroke="#d9e2ee" stroke-width="1"/>
+<text x="82" y="163" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#17233b">1.08</text>
+<text x="156" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">1</text>
+<text x="280" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">2</text>
+<text x="404" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">3</text>
+<text x="528" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">4</text>
+<text x="652" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">5</text>
+<text x="775" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">6</text>
+<text x="899" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">7</text>
+<text x="1023" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">8</text>
+<text x="1147" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">9</text>
+<text x="1271" y="604" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="23" font-weight="400" fill="#4d617c">10</text>
+<circle cx="153" cy="548" r="9" fill="#6742ba"/>
+<circle cx="277" cy="473" r="9" fill="#6742ba"/>
+<circle cx="401" cy="470" r="9" fill="#6742ba"/>
+<circle cx="525" cy="332" r="9" fill="#6742ba"/>
+<circle cx="649" cy="218" r="9" fill="#6742ba"/>
+<circle cx="772" cy="240" r="9" fill="#6742ba"/>
+<circle cx="896" cy="487" r="9" fill="#6742ba"/>
+<circle cx="1020" cy="509" r="9" fill="#6742ba"/>
+<circle cx="1144" cy="488" r="9" fill="#6742ba"/>
+<circle cx="1268" cy="317" r="9" fill="#6742ba"/>
+<circle cx="177" cy="463" r="9" fill="#007782"/>
+<circle cx="301" cy="484" r="9" fill="#007782"/>
+<circle cx="425" cy="463" r="9" fill="#007782"/>
+<circle cx="549" cy="398" r="9" fill="#007782"/>
+<circle cx="673" cy="455" r="9" fill="#007782"/>
+<circle cx="796" cy="475" r="9" fill="#007782"/>
+<circle cx="920" cy="502" r="9" fill="#007782"/>
+<circle cx="1044" cy="403" r="9" fill="#007782"/>
+<circle cx="1168" cy="448" r="9" fill="#007782"/>
+<circle cx="1292" cy="393" r="9" fill="#007782"/>
+<circle cx="181" cy="663" r="9" fill="#6742ba"/>
+<text x="203" y="650" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="24" font-weight="400" fill="#17233b">Discovery: 0.953 s · 6/10 below</text>
+<circle cx="704" cy="663" r="9" fill="#007782"/>
+<text x="726" y="650" dominant-baseline="hanging" font-family="Segoe UI, sans-serif" font-size="24" font-weight="400" fill="#17233b">Confirmation: 0.958 s · 10/10 below</text>
+</svg>
