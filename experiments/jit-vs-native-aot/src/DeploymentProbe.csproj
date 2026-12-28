@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RuntimeFrameworkVersion>11.0.1</RuntimeFrameworkVersion>
+    <RollForward>Disable</RollForward>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../parallel-scaling/src/Article03/Reader.cs;../../parallel-scaling/src/Article03/Reader.FastTag.cs;../../parallel-scaling/src/Article03/WorkerAffinity.cs;../../parallel-scaling/src/Article03/ParallelChecks.cs" LinkBase="ParallelScaling" />
+    <Compile Include="../../parallel-scaling/src/LegacyParser/DelimiterExperiments.cs;../../parallel-scaling/src/LegacyParser/FusedSuffixParser.cs;../../parallel-scaling/src/LegacyParser/PackedStationKey.cs" LinkBase="Parser" />
+    <Compile Include="../../parallel-scaling/src/Experiment/Canonical.cs;../../parallel-scaling/src/Experiment/Reference.cs" LinkBase="Reference" />
+  </ItemGroup>
+</Project>

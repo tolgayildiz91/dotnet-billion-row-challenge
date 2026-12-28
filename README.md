@@ -104,9 +104,9 @@ Clone or download the repository and open experiments/runtime-evolution/dashboar
 ## Five-part research series
 
 1. [One Billion Rows. Six .NET Versions. Zero Source Changes.](https://medium.com/@tolgayildiz91/one-billion-rows-six-net-versions-zero-source-changes-0db93b941568)
-2. **From String.Split to SIMD** · Upcoming.
-3. **More Threads, Less Performance?** · Upcoming.
-4. **JIT vs Native AOT** · Upcoming.
+2. [From String.Split to AVX-512: Processing 1 Billion Rows in 14.2 Seconds with C#](https://medium.com/@tolgayildiz91/from-string-split-to-avx-512-processing-1-billion-rows-in-14-2-seconds-with-c-3310d95023a6)
+3. [One Billion Rows in Under One Second with C# and .NET 11](https://medium.com/@tolgayildiz91/one-billion-rows-in-under-one-second-with-c-and-net-11-9bd323d43a4d)
+4. **JIT vs Native AOT** · [Reproduction package](experiments/jit-vs-native-aot/).
 5. **How Fast Can C# Really Go?** · Upcoming.
 
 ## Contributing

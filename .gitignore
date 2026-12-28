@@ -8,3 +8,4 @@ BenchmarkDotNet.Artifacts/
 *.user
 /experiments/parallel-scaling/datasets/
 /experiments/parallel-scaling/reproduction/
+/experiments/jit-vs-native-aot/work/

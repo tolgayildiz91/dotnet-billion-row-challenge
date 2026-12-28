@@ -1,0 +1,62 @@
+{
+  "1k": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 1000,
+    "bytes": 13317,
+    "uniqueStations": 437,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "f151abcbe735be58b4fd9f3742f1eb27b409b35ce0f40b8c02926cda2e9cf27e",
+    "file": "measurements-v2-1k.txt",
+    "canonicalOutputSha256": "6fcdfa0df20446cf7174388afb9d495d4dacbf9566d5f148be21f4ae5387b6a2"
+  },
+  "1m": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 1000000,
+    "bytes": 13285646,
+    "uniqueStations": 512,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "68ca869414078993ce9568e06be141efb57761b1d60bc7c4351eea600504a48a",
+    "file": "measurements-v2-1m.txt",
+    "canonicalOutputSha256": "c54423dafc7b7192a9ebb6e7fa73558d663af24838afcf7d3ae16f1239a1f751"
+  },
+  "10m": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 10000000,
+    "bytes": 132855562,
+    "uniqueStations": 512,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "338e1231346dccd2ee1cb337be2dadd1190058dcfe278136ec98171d00b002de",
+    "file": "measurements-v2-10m.txt",
+    "canonicalOutputSha256": "69f438c733fe19effae10b548e888518abf50fff78c8675016a1672fb871f201"
+  },
+  "100m": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 100000000,
+    "bytes": 1328535772,
+    "uniqueStations": 512,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "0ffaa795e2dfc59c704fe107d09ab37281dd17ad30f487d2829f60229bcfb868",
+    "file": "measurements-v2-100m.txt",
+    "canonicalOutputSha256": "96a88a01e31ccae5213114f00c2293bedc3419974c22622054b4ff846e0795c3"
+  },
+  "1b": {
+    "generator": "synthetic-stations-v2-splitmix64",
+    "seed": 20261201,
+    "rows": 1000000000,
+    "bytes": 13285256115,
+    "uniqueStations": 512,
+    "encoding": "UTF-8 without BOM",
+    "lineEnding": "LF",
+    "sha256": "86a122fb769190014e371aace02d302208a20d5524268f0ef20f16695bcd2603",
+    "file": "measurements-v2-1b.txt",
+    "canonicalOutputSha256": "0c63b7c07ca6136d0990dd05e3a8b15dbfb0badd2e7bdb370eee73f83dc674f3"
+  }
+}
