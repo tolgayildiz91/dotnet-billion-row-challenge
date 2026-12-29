@@ -2,6 +2,8 @@
 
 This Windows x64 experiment changes the deployment and compilation mode of the same C# parser on .NET 11.0.1. The published build uses the parser from [parallel scaling](../parallel-scaling/), a small common entry point and source-generated JSON for runtime and process diagnostics.
 
+The benchmark host used an AMD Ryzen 9 9950X3D with 16 physical cores, 32 logical processors, 64 GB of installed DDR5 RAM at 6000 MT/s and a Crucial T705 NVMe SSD.
+
 ## Prerequisites
 
 - .NET SDK 11.0.101 and .NET runtime 11.0.1 x64.
@@ -63,5 +65,7 @@ To replicate publish timing, first populate the package cache with a publish out
 ## Evidence and limits
 
 [Methodology](METHODOLOGY.md) · [Summary CSV](results/summary.csv) · [Summary JSON](results/summary.json) · [Paired ratios](results/paired.csv)
+
+[Startup](charts/startup-dec28.png) · [Dataset scaling](charts/dataset-scaling-dec28.png) · [Worker scaling](charts/worker-scaling-dec28.png) · [Paired ratios and intervals](charts/paired-headline-dec28.png) · [32-worker confirmation](charts/confirmation-dec28.png) · [JIT settings](charts/jit-controls-dec28.png) · [Publish payload and time](charts/deployment-dec28.png)
 
 Results apply to the supplied synthetic station and temperature distribution on one Windows host. The JSON includes counts, medians, ranges, variability and paired intervals. The input generator and aggregate schema are MIT-licensed under the repository [LICENSE](../../LICENSE). The original challenge and third-party references are credited in the [series notices](../runtime-evolution/docs/THIRD_PARTY_NOTICES.md).
